@@ -1,0 +1,8532 @@
+[
+  {
+    "id": "HGDP00191",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3925,
+      "ivc": 0.4792,
+      "aasi": 0.1283
+    }
+  },
+  {
+    "id": "HGDP00150",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.4984,
+      "ivc": 0.155,
+      "aasi": 0.3466
+    }
+  },
+  {
+    "id": "LP6005441-DNA_C10",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.1561,
+      "ivc": 0.7022,
+      "aasi": 0.1416
+    }
+  },
+  {
+    "id": "HGDP00241",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.573,
+      "ivc": 0.3504,
+      "aasi": 0.0766
+    }
+  },
+  {
+    "id": "HGDP00175",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.398,
+      "ivc": 0.0,
+      "aasi": 0.602
+    }
+  },
+  {
+    "id": "HGDP00076",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.4541,
+      "ivc": 0.4056,
+      "aasi": 0.1403
+    }
+  },
+  {
+    "id": "HGDP00035",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3208,
+      "ivc": 0.6792,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00210",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3457,
+      "ivc": 0.5155,
+      "aasi": 0.1388
+    }
+  },
+  {
+    "id": "HGDP00094",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3133,
+      "ivc": 0.6867,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00192",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3349,
+      "ivc": 0.5122,
+      "aasi": 0.1529
+    }
+  },
+  {
+    "id": "HGDP00145",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.4894,
+      "ivc": 0.479,
+      "aasi": 0.0316
+    }
+  },
+  {
+    "id": "HGDP00298",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4518,
+      "ivc": 0.4428,
+      "aasi": 0.1054
+    }
+  },
+  {
+    "id": "HGDP00054",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3806,
+      "ivc": 0.6194,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00098",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.4339,
+      "ivc": 0.4854,
+      "aasi": 0.0807
+    }
+  },
+  {
+    "id": "HGDP00041",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.4297,
+      "ivc": 0.5703,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00199",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3221,
+      "ivc": 0.6779,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00155",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3799,
+      "ivc": 0.6201,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00070",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.279,
+      "ivc": 0.4123,
+      "aasi": 0.3087
+    }
+  },
+  {
+    "id": "HGDP00072",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3408,
+      "ivc": 0.6592,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00082",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.4439,
+      "ivc": 0.5561,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00146",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.4733,
+      "ivc": 0.5267,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00007",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3195,
+      "ivc": 0.6805,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00153",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.451,
+      "ivc": 0.4813,
+      "aasi": 0.0677
+    }
+  },
+  {
+    "id": "HGDP00049",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3264,
+      "ivc": 0.6736,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00086",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.326,
+      "ivc": 0.674,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00003",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3319,
+      "ivc": 0.6681,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00037",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3558,
+      "ivc": 0.6442,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00330",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4518,
+      "ivc": 0.4428,
+      "aasi": 0.1054
+    }
+  },
+  {
+    "id": "HGDP00189",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3831,
+      "ivc": 0.4838,
+      "aasi": 0.1331
+    }
+  },
+  {
+    "id": "HGDP00321",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4518,
+      "ivc": 0.4428,
+      "aasi": 0.1054
+    }
+  },
+  {
+    "id": "HGDP00304",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4518,
+      "ivc": 0.4428,
+      "aasi": 0.1054
+    }
+  },
+  {
+    "id": "HGDP00068",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.4062,
+      "ivc": 0.5443,
+      "aasi": 0.0496
+    }
+  },
+  {
+    "id": "LP6005441-DNA_C01",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3228,
+      "ivc": 0.6772,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00060",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.4953,
+      "ivc": 0.3197,
+      "aasi": 0.185
+    }
+  },
+  {
+    "id": "LP6005441-DNA_D10",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.3169,
+      "ivc": 0.5487,
+      "aasi": 0.1344
+    }
+  },
+  {
+    "id": "HGDP00228",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.4799,
+      "ivc": 0.3906,
+      "aasi": 0.1295
+    }
+  },
+  {
+    "id": "HGDP00254",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.5281,
+      "ivc": 0.3634,
+      "aasi": 0.1085
+    }
+  },
+  {
+    "id": "HGDP00248",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.4315,
+      "ivc": 0.4252,
+      "aasi": 0.1433
+    }
+  },
+  {
+    "id": "HGDP00134",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.4119,
+      "ivc": 0.5295,
+      "aasi": 0.0586
+    }
+  },
+  {
+    "id": "HGDP00011",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3213,
+      "ivc": 0.6787,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00244",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.5023,
+      "ivc": 0.3573,
+      "aasi": 0.1404
+    }
+  },
+  {
+    "id": "HGDP00243",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.5348,
+      "ivc": 0.4005,
+      "aasi": 0.0648
+    }
+  },
+  {
+    "id": "HGDP00133",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3548,
+      "ivc": 0.6452,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00043",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3769,
+      "ivc": 0.6088,
+      "aasi": 0.0143
+    }
+  },
+  {
+    "id": "HGDP00197",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.4453,
+      "ivc": 0.3914,
+      "aasi": 0.1634
+    }
+  },
+  {
+    "id": "HGDP00151",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3722,
+      "ivc": 0.6045,
+      "aasi": 0.0233
+    }
+  },
+  {
+    "id": "HGDP00158",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3206,
+      "ivc": 0.6794,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00177",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3195,
+      "ivc": 0.4252,
+      "aasi": 0.2553
+    }
+  },
+  {
+    "id": "HGDP00130",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.4603,
+      "ivc": 0.0,
+      "aasi": 0.5397
+    }
+  },
+  {
+    "id": "HGDP00140",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.4351,
+      "ivc": 0.5047,
+      "aasi": 0.0602
+    }
+  },
+  {
+    "id": "HGDP00092",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3323,
+      "ivc": 0.6359,
+      "aasi": 0.0318
+    }
+  },
+  {
+    "id": "HGDP00143",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3679,
+      "ivc": 0.4561,
+      "aasi": 0.176
+    }
+  },
+  {
+    "id": "HGDP00313",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.45,
+      "ivc": 0.4426,
+      "aasi": 0.1073
+    }
+  },
+  {
+    "id": "HGDP00307",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.5083,
+      "ivc": 0.4107,
+      "aasi": 0.081
+    }
+  },
+  {
+    "id": "HGDP00179",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.2821,
+      "ivc": 0.6269,
+      "aasi": 0.091
+    }
+  },
+  {
+    "id": "HGDP00064",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.332,
+      "ivc": 0.668,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00259",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.5273,
+      "ivc": 0.3863,
+      "aasi": 0.0864
+    }
+  },
+  {
+    "id": "HGDP00222",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.5105,
+      "ivc": 0.341,
+      "aasi": 0.1485
+    }
+  },
+  {
+    "id": "HGDP00234",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.4217,
+      "ivc": 0.448,
+      "aasi": 0.1303
+    }
+  },
+  {
+    "id": "HGDP00311",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4518,
+      "ivc": 0.4428,
+      "aasi": 0.1054
+    }
+  },
+  {
+    "id": "HGDP00039",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3403,
+      "ivc": 0.5803,
+      "aasi": 0.0794
+    }
+  },
+  {
+    "id": "HGDP00131",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.4113,
+      "ivc": 0.5887,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00171",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.4364,
+      "ivc": 0.4432,
+      "aasi": 0.1204
+    }
+  },
+  {
+    "id": "HGDP00277",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4518,
+      "ivc": 0.4428,
+      "aasi": 0.1054
+    }
+  },
+  {
+    "id": "HGDP00247",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.3451,
+      "ivc": 0.5183,
+      "aasi": 0.1366
+    }
+  },
+  {
+    "id": "HGDP00029",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.4161,
+      "ivc": 0.357,
+      "aasi": 0.2268
+    }
+  },
+  {
+    "id": "HGDP00302",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.447,
+      "ivc": 0.4424,
+      "aasi": 0.1106
+    }
+  },
+  {
+    "id": "HGDP00315",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4993,
+      "ivc": 0.402,
+      "aasi": 0.0987
+    }
+  },
+  {
+    "id": "HGDP00033",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3205,
+      "ivc": 0.6795,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00144",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3937,
+      "ivc": 0.6063,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00183",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3468,
+      "ivc": 0.5134,
+      "aasi": 0.1399
+    }
+  },
+  {
+    "id": "HGDP00139",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.4438,
+      "ivc": 0.3838,
+      "aasi": 0.1724
+    }
+  },
+  {
+    "id": "HGDP00045",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3205,
+      "ivc": 0.6795,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00262",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.5427,
+      "ivc": 0.3257,
+      "aasi": 0.1316
+    }
+  },
+  {
+    "id": "HGDP00181",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3216,
+      "ivc": 0.5793,
+      "aasi": 0.099
+    }
+  },
+  {
+    "id": "HGDP00149",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.4284,
+      "ivc": 0.3659,
+      "aasi": 0.2057
+    }
+  },
+  {
+    "id": "HGDP00285",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4821,
+      "ivc": 0.4399,
+      "aasi": 0.078
+    }
+  },
+  {
+    "id": "HGDP00096",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3518,
+      "ivc": 0.641,
+      "aasi": 0.0072
+    }
+  },
+  {
+    "id": "HGDP00017",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3336,
+      "ivc": 0.6664,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00148",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3887,
+      "ivc": 0.5803,
+      "aasi": 0.031
+    }
+  },
+  {
+    "id": "HGDP00230",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.4897,
+      "ivc": 0.3822,
+      "aasi": 0.1281
+    }
+  },
+  {
+    "id": "HGDP00206",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3223,
+      "ivc": 0.4771,
+      "aasi": 0.2006
+    }
+  },
+  {
+    "id": "HGDP00047",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.4513,
+      "ivc": 0.5087,
+      "aasi": 0.04
+    }
+  },
+  {
+    "id": "HGDP00141",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3971,
+      "ivc": 0.5699,
+      "aasi": 0.033
+    }
+  },
+  {
+    "id": "HGDP00080",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.4059,
+      "ivc": 0.5941,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "LP6005441-DNA_D01",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3333,
+      "ivc": 0.6601,
+      "aasi": 0.0066
+    }
+  },
+  {
+    "id": "HGDP00015",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3598,
+      "ivc": 0.6402,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00224",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.5297,
+      "ivc": 0.3781,
+      "aasi": 0.0922
+    }
+  },
+  {
+    "id": "HGDP00187",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3895,
+      "ivc": 0.5062,
+      "aasi": 0.1043
+    }
+  },
+  {
+    "id": "HGDP00161",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3737,
+      "ivc": 0.6084,
+      "aasi": 0.0179
+    }
+  },
+  {
+    "id": "LP6005441-DNA_D07",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3668,
+      "ivc": 0.6332,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00251",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.2771,
+      "ivc": 0.5956,
+      "aasi": 0.1273
+    }
+  },
+  {
+    "id": "HGDP00258",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.4124,
+      "ivc": 0.4069,
+      "aasi": 0.1808
+    }
+  },
+  {
+    "id": "HGDP00309",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4518,
+      "ivc": 0.4428,
+      "aasi": 0.1054
+    }
+  },
+  {
+    "id": "LP6005441-DNA_D03",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3617,
+      "ivc": 0.6383,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00169",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3386,
+      "ivc": 0.5112,
+      "aasi": 0.1502
+    }
+  },
+  {
+    "id": "HGDP00021",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3597,
+      "ivc": 0.6403,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00066",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3281,
+      "ivc": 0.6719,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00281",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4518,
+      "ivc": 0.4428,
+      "aasi": 0.1054
+    }
+  },
+  {
+    "id": "LP6005441-DNA_E06",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4518,
+      "ivc": 0.4428,
+      "aasi": 0.1054
+    }
+  },
+  {
+    "id": "LP6005441-DNA_H11",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.2605,
+      "ivc": 0.6065,
+      "aasi": 0.133
+    }
+  },
+  {
+    "id": "HGDP00025",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3237,
+      "ivc": 0.6763,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "LP6005441-DNA_C03",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3488,
+      "ivc": 0.612,
+      "aasi": 0.0392
+    }
+  },
+  {
+    "id": "HGDP00023",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3293,
+      "ivc": 0.6707,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00290",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4465,
+      "ivc": 0.4376,
+      "aasi": 0.1159
+    }
+  },
+  {
+    "id": "HGDP00137",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3858,
+      "ivc": 0.6142,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00031",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3474,
+      "ivc": 0.6526,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00135",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3661,
+      "ivc": 0.6339,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00167",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3305,
+      "ivc": 0.5314,
+      "aasi": 0.1381
+    }
+  },
+  {
+    "id": "HGDP00201",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3658,
+      "ivc": 0.4989,
+      "aasi": 0.1353
+    }
+  },
+  {
+    "id": "HGDP00333",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4518,
+      "ivc": 0.4428,
+      "aasi": 0.1054
+    }
+  },
+  {
+    "id": "HGDP00239",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.3389,
+      "ivc": 0.464,
+      "aasi": 0.1971
+    }
+  },
+  {
+    "id": "HGDP00136",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3634,
+      "ivc": 0.6366,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00323",
+    "population": "Kalash",
+    "region": "Chitral",
+    "globalAncestry": {
+      "steppe": 0.4518,
+      "ivc": 0.4428,
+      "aasi": 0.1054
+    }
+  },
+  {
+    "id": "LP6005441-DNA_C07",
+    "population": "Makrani",
+    "region": "Makran Coast",
+    "globalAncestry": {
+      "steppe": 0.3507,
+      "ivc": 0.6493,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00052",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3619,
+      "ivc": 0.6381,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "LP6005441-DNA_G11",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.396,
+      "ivc": 0.4888,
+      "aasi": 0.1152
+    }
+  },
+  {
+    "id": "HGDP00088",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3306,
+      "ivc": 0.6694,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00078",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3982,
+      "ivc": 0.5772,
+      "aasi": 0.0246
+    }
+  },
+  {
+    "id": "HGDP00074",
+    "population": "Balochi",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.3205,
+      "ivc": 0.6795,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "HGDP00214",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.5579,
+      "ivc": 0.3647,
+      "aasi": 0.0773
+    }
+  },
+  {
+    "id": "HGDP00237",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.421,
+      "ivc": 0.3842,
+      "aasi": 0.1948
+    }
+  },
+  {
+    "id": "HGDP00264",
+    "population": "Pathan",
+    "region": "Khyber Pakhtunkhwa",
+    "globalAncestry": {
+      "steppe": 0.4792,
+      "ivc": 0.3836,
+      "aasi": 0.1373
+    }
+  },
+  {
+    "id": "HGDP00013",
+    "population": "Brahui",
+    "region": "Balochistan",
+    "globalAncestry": {
+      "steppe": 0.4416,
+      "ivc": 0.1115,
+      "aasi": 0.4469
+    }
+  },
+  {
+    "id": "HGDP00205",
+    "population": "Sindhi",
+    "region": "Sindh",
+    "globalAncestry": {
+      "steppe": 0.3579,
+      "ivc": 0.5471,
+      "aasi": 0.095
+    }
+  },
+  {
+    "id": "HG03487",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3391,
+      "ivc": 0.3727,
+      "aasi": 0.2882
+    }
+  },
+  {
+    "id": "HG03606",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2257,
+      "ivc": 0.1358,
+      "aasi": 0.6385
+    }
+  },
+  {
+    "id": "HG03618",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.399,
+      "ivc": 0.3892,
+      "aasi": 0.2118
+    }
+  },
+  {
+    "id": "HG03633",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3154,
+      "ivc": 0.3682,
+      "aasi": 0.3164
+    }
+  },
+  {
+    "id": "HG03639",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2758,
+      "ivc": 0.315,
+      "aasi": 0.4092
+    }
+  },
+  {
+    "id": "HG03650",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.0118,
+      "ivc": 0.6589,
+      "aasi": 0.3293
+    }
+  },
+  {
+    "id": "HG03682",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1683,
+      "ivc": 0.3532,
+      "aasi": 0.4785
+    }
+  },
+  {
+    "id": "HG03699",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2589,
+      "ivc": 0.298,
+      "aasi": 0.4431
+    }
+  },
+  {
+    "id": "HG03700",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3053,
+      "ivc": 0.3052,
+      "aasi": 0.3895
+    }
+  },
+  {
+    "id": "HG03721",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2349,
+      "ivc": 0.377,
+      "aasi": 0.3881
+    }
+  },
+  {
+    "id": "HG03725",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1784,
+      "ivc": 0.3743,
+      "aasi": 0.4473
+    }
+  },
+  {
+    "id": "HG03761",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3034,
+      "ivc": 0.4008,
+      "aasi": 0.2958
+    }
+  },
+  {
+    "id": "HG03794",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2469,
+      "ivc": 0.1692,
+      "aasi": 0.5839
+    }
+  },
+  {
+    "id": "HG03797",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2741,
+      "ivc": 0.1506,
+      "aasi": 0.5753
+    }
+  },
+  {
+    "id": "HG03799",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2458,
+      "ivc": 0.1255,
+      "aasi": 0.6287
+    }
+  },
+  {
+    "id": "HG03806",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2495,
+      "ivc": 0.1951,
+      "aasi": 0.5554
+    }
+  },
+  {
+    "id": "HG03904",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2032,
+      "ivc": 0.2178,
+      "aasi": 0.579
+    }
+  },
+  {
+    "id": "HG03929",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1956,
+      "ivc": 0.2327,
+      "aasi": 0.5717
+    }
+  },
+  {
+    "id": "HG04127",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1563,
+      "ivc": 0.385,
+      "aasi": 0.4587
+    }
+  },
+  {
+    "id": "HG04132",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2519,
+      "ivc": 0.1678,
+      "aasi": 0.5802
+    }
+  },
+  {
+    "id": "HG04135",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2798,
+      "ivc": 0.1289,
+      "aasi": 0.5913
+    }
+  },
+  {
+    "id": "HG04147",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1996,
+      "ivc": 0.2569,
+      "aasi": 0.5435
+    }
+  },
+  {
+    "id": "HG04149",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2193,
+      "ivc": 0.2097,
+      "aasi": 0.571
+    }
+  },
+  {
+    "id": "HG04150",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.0275,
+      "ivc": 0.4072,
+      "aasi": 0.5653
+    }
+  },
+  {
+    "id": "HG04174",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.186,
+      "ivc": 0.2562,
+      "aasi": 0.5578
+    }
+  },
+  {
+    "id": "HG04191",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1796,
+      "ivc": 0.2256,
+      "aasi": 0.5948
+    }
+  },
+  {
+    "id": "HG04192",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1767,
+      "ivc": 0.272,
+      "aasi": 0.5513
+    }
+  },
+  {
+    "id": "NA06993",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA07022",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA07031",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA07034",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA07055",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA07345",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA07346",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA07435",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11839",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11882",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11891",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11917",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11993",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12056",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12057",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12145",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12146",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12236",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12239",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12248",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12264",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12274",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12343",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12376",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12875",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12891",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12892",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA06985",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA06986",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA06994",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA07000",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA07037",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA07051",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA07347",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA07357",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11829",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11830",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11831",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11832",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11840",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11881",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11894",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11918",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11919",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11920",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11931",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11992",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11994",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11995",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12003",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12004",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12005",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12006",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12043",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12044",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12045",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12144",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12154",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12155",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12156",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12234",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12249",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12414",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12716",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12717",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12749",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12750",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12751",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12760",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12761",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12762",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12763",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12776",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12812",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12813",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12814",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12815",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12828",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12872",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12873",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12874",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA18526",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18532",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18537",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0475,
+      "ivc": 0.0,
+      "aasi": 0.9525
+    }
+  },
+  {
+    "id": "NA18542",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18545",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18547",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0486,
+      "ivc": 0.0,
+      "aasi": 0.9514
+    }
+  },
+  {
+    "id": "NA18550",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0472,
+      "ivc": 0.0,
+      "aasi": 0.9528
+    }
+  },
+  {
+    "id": "NA18552",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18555",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0532,
+      "ivc": 0.0,
+      "aasi": 0.9468
+    }
+  },
+  {
+    "id": "NA18558",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0468,
+      "ivc": 0.0,
+      "aasi": 0.9532
+    }
+  },
+  {
+    "id": "NA18561",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0583,
+      "ivc": 0.0,
+      "aasi": 0.9417
+    }
+  },
+  {
+    "id": "NA18562",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.047,
+      "ivc": 0.0,
+      "aasi": 0.953
+    }
+  },
+  {
+    "id": "NA18563",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0468,
+      "ivc": 0.0,
+      "aasi": 0.9532
+    }
+  },
+  {
+    "id": "NA18564",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0507,
+      "ivc": 0.0,
+      "aasi": 0.9493
+    }
+  },
+  {
+    "id": "NA18566",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18570",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18571",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0469,
+      "ivc": 0.0,
+      "aasi": 0.9531
+    }
+  },
+  {
+    "id": "NA18572",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18573",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18577",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18579",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0466,
+      "ivc": 0.0,
+      "aasi": 0.9534
+    }
+  },
+  {
+    "id": "NA18582",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18592",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18593",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18603",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18605",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18608",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0473,
+      "ivc": 0.0,
+      "aasi": 0.9527
+    }
+  },
+  {
+    "id": "NA18609",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0492,
+      "ivc": 0.0,
+      "aasi": 0.9508
+    }
+  },
+  {
+    "id": "NA18638",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA07056",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA18614",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA06984",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA06989",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11843",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11892",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11893",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11930",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12058",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12272",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12273",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12275",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12282",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12283",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12286",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12340",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12341",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12342",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12347",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12348",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12383",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12399",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12400",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12413",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12718",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12748",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12775",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12777",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12778",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12827",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12829",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12830A",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12842",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12843",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12889",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12890",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA18530",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0487,
+      "ivc": 0.0,
+      "aasi": 0.9513
+    }
+  },
+  {
+    "id": "NA18534",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18536",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18543",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18544",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0466,
+      "ivc": 0.0,
+      "aasi": 0.9534
+    }
+  },
+  {
+    "id": "NA18546",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18548",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18549",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18557",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18559",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0474,
+      "ivc": 0.0,
+      "aasi": 0.9526
+    }
+  },
+  {
+    "id": "NA18595",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18596",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18597",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0483,
+      "ivc": 0.0,
+      "aasi": 0.9517
+    }
+  },
+  {
+    "id": "NA18599",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18602",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0489,
+      "ivc": 0.0,
+      "aasi": 0.9511
+    }
+  },
+  {
+    "id": "NA18606",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18610",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18611",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18612",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0494,
+      "ivc": 0.0,
+      "aasi": 0.9506
+    }
+  },
+  {
+    "id": "NA18613",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0487,
+      "ivc": 0.0,
+      "aasi": 0.9513
+    }
+  },
+  {
+    "id": "NA18615",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.048,
+      "ivc": 0.0,
+      "aasi": 0.952
+    }
+  },
+  {
+    "id": "NA18616",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18617",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18618",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0484,
+      "ivc": 0.0,
+      "aasi": 0.9516
+    }
+  },
+  {
+    "id": "NA18619",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0468,
+      "ivc": 0.0,
+      "aasi": 0.9532
+    }
+  },
+  {
+    "id": "NA18620",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0467,
+      "ivc": 0.0,
+      "aasi": 0.9533
+    }
+  },
+  {
+    "id": "NA18621",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18622",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18623",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0535,
+      "ivc": 0.0,
+      "aasi": 0.9465
+    }
+  },
+  {
+    "id": "NA18624",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18625",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0471,
+      "ivc": 0.0,
+      "aasi": 0.9529
+    }
+  },
+  {
+    "id": "NA18626",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0584,
+      "ivc": 0.0,
+      "aasi": 0.9416
+    }
+  },
+  {
+    "id": "NA18627",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18628",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0466,
+      "ivc": 0.0,
+      "aasi": 0.9534
+    }
+  },
+  {
+    "id": "NA18630",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18631",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18632",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18633",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18634",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18635",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18636",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18639",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18640",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0471,
+      "ivc": 0.0,
+      "aasi": 0.9529
+    }
+  },
+  {
+    "id": "NA18641",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18642",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0605,
+      "ivc": 0.0,
+      "aasi": 0.9395
+    }
+  },
+  {
+    "id": "NA18643",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.048,
+      "ivc": 0.0,
+      "aasi": 0.952
+    }
+  },
+  {
+    "id": "NA18645",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18647",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0509,
+      "ivc": 0.0,
+      "aasi": 0.9491
+    }
+  },
+  {
+    "id": "NA18740",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18745",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0488,
+      "ivc": 0.0,
+      "aasi": 0.9512
+    }
+  },
+  {
+    "id": "NA18747",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18748",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18749",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0467,
+      "ivc": 0.0,
+      "aasi": 0.9533
+    }
+  },
+  {
+    "id": "NA18757",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA11932",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA11933",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA12046",
+    "population": "CEU",
+    "region": "Northern Europe",
+    "globalAncestry": {
+      "steppe": 1.0,
+      "ivc": 0.0,
+      "aasi": 0.0
+    }
+  },
+  {
+    "id": "NA18525",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18528",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0475,
+      "ivc": 0.0,
+      "aasi": 0.9525
+    }
+  },
+  {
+    "id": "NA18531",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0503,
+      "ivc": 0.0,
+      "aasi": 0.9497
+    }
+  },
+  {
+    "id": "NA18533",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18535",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0564,
+      "ivc": 0.0,
+      "aasi": 0.9436
+    }
+  },
+  {
+    "id": "NA18538",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0479,
+      "ivc": 0.0,
+      "aasi": 0.9521
+    }
+  },
+  {
+    "id": "NA18539",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18541",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0466,
+      "ivc": 0.0,
+      "aasi": 0.9534
+    }
+  },
+  {
+    "id": "NA18553",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0,
+      "ivc": 0.0,
+      "aasi": 1.0
+    }
+  },
+  {
+    "id": "NA18560",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0476,
+      "ivc": 0.0,
+      "aasi": 0.9524
+    }
+  },
+  {
+    "id": "NA18565",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18567",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18574",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18591",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18629",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18644",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0465,
+      "ivc": 0.0,
+      "aasi": 0.9535
+    }
+  },
+  {
+    "id": "NA18646",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0489,
+      "ivc": 0.0,
+      "aasi": 0.9511
+    }
+  },
+  {
+    "id": "NA18648",
+    "population": "CHB",
+    "region": "Beijing, China",
+    "globalAncestry": {
+      "steppe": 0.0578,
+      "ivc": 0.0,
+      "aasi": 0.9422
+    }
+  },
+  {
+    "id": "NA20845",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3204,
+      "ivc": 0.3588,
+      "aasi": 0.3208
+    }
+  },
+  {
+    "id": "NA20846",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2981,
+      "ivc": 0.4293,
+      "aasi": 0.2725
+    }
+  },
+  {
+    "id": "NA20847",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2239,
+      "ivc": 0.4347,
+      "aasi": 0.3413
+    }
+  },
+  {
+    "id": "NA20849",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2461,
+      "ivc": 0.4003,
+      "aasi": 0.3536
+    }
+  },
+  {
+    "id": "NA20850",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3987,
+      "ivc": 0.3719,
+      "aasi": 0.2294
+    }
+  },
+  {
+    "id": "NA20851",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.0052,
+      "ivc": 0.648,
+      "aasi": 0.3469
+    }
+  },
+  {
+    "id": "NA20852",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3438,
+      "ivc": 0.3654,
+      "aasi": 0.2908
+    }
+  },
+  {
+    "id": "NA20853",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.1975,
+      "ivc": 0.4394,
+      "aasi": 0.3631
+    }
+  },
+  {
+    "id": "NA20854",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3891,
+      "ivc": 0.3548,
+      "aasi": 0.256
+    }
+  },
+  {
+    "id": "NA20856",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3168,
+      "ivc": 0.3365,
+      "aasi": 0.3468
+    }
+  },
+  {
+    "id": "NA20858",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.4463,
+      "ivc": 0.4125,
+      "aasi": 0.1412
+    }
+  },
+  {
+    "id": "NA20859",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2354,
+      "ivc": 0.4026,
+      "aasi": 0.362
+    }
+  },
+  {
+    "id": "NA20861",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.1898,
+      "ivc": 0.4207,
+      "aasi": 0.3895
+    }
+  },
+  {
+    "id": "NA20862",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.4911,
+      "ivc": 0.3178,
+      "aasi": 0.1911
+    }
+  },
+  {
+    "id": "NA20866",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3514,
+      "ivc": 0.3528,
+      "aasi": 0.2959
+    }
+  },
+  {
+    "id": "NA20869",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2378,
+      "ivc": 0.3831,
+      "aasi": 0.3791
+    }
+  },
+  {
+    "id": "NA20870",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3707,
+      "ivc": 0.4686,
+      "aasi": 0.1606
+    }
+  },
+  {
+    "id": "NA20872",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.396,
+      "ivc": 0.4134,
+      "aasi": 0.1906
+    }
+  },
+  {
+    "id": "NA20874",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.272,
+      "ivc": 0.395,
+      "aasi": 0.333
+    }
+  },
+  {
+    "id": "NA20875",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.1961,
+      "ivc": 0.4295,
+      "aasi": 0.3743
+    }
+  },
+  {
+    "id": "NA20876",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2255,
+      "ivc": 0.4219,
+      "aasi": 0.3526
+    }
+  },
+  {
+    "id": "NA20877",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2446,
+      "ivc": 0.3871,
+      "aasi": 0.3684
+    }
+  },
+  {
+    "id": "NA20878",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2544,
+      "ivc": 0.3578,
+      "aasi": 0.3879
+    }
+  },
+  {
+    "id": "NA20881",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.435,
+      "ivc": 0.3583,
+      "aasi": 0.2067
+    }
+  },
+  {
+    "id": "NA20882",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.4352,
+      "ivc": 0.2982,
+      "aasi": 0.2666
+    }
+  },
+  {
+    "id": "NA20884",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.1992,
+      "ivc": 0.4148,
+      "aasi": 0.386
+    }
+  },
+  {
+    "id": "NA20885",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3281,
+      "ivc": 0.4078,
+      "aasi": 0.2642
+    }
+  },
+  {
+    "id": "NA20886",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3762,
+      "ivc": 0.3695,
+      "aasi": 0.2542
+    }
+  },
+  {
+    "id": "NA20887",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2557,
+      "ivc": 0.4354,
+      "aasi": 0.3089
+    }
+  },
+  {
+    "id": "NA20888",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2594,
+      "ivc": 0.3682,
+      "aasi": 0.3725
+    }
+  },
+  {
+    "id": "NA20889",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2202,
+      "ivc": 0.4346,
+      "aasi": 0.3452
+    }
+  },
+  {
+    "id": "NA20890",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.4071,
+      "ivc": 0.341,
+      "aasi": 0.2519
+    }
+  },
+  {
+    "id": "NA20891",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.4415,
+      "ivc": 0.3107,
+      "aasi": 0.2478
+    }
+  },
+  {
+    "id": "NA20892",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.271,
+      "ivc": 0.3594,
+      "aasi": 0.3697
+    }
+  },
+  {
+    "id": "NA20894",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3222,
+      "ivc": 0.4104,
+      "aasi": 0.2673
+    }
+  },
+  {
+    "id": "NA20895",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3127,
+      "ivc": 0.4052,
+      "aasi": 0.2821
+    }
+  },
+  {
+    "id": "NA20896",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.183,
+      "ivc": 0.4475,
+      "aasi": 0.3695
+    }
+  },
+  {
+    "id": "NA20897",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.1641,
+      "ivc": 0.4068,
+      "aasi": 0.4291
+    }
+  },
+  {
+    "id": "NA20899",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.257,
+      "ivc": 0.3632,
+      "aasi": 0.3798
+    }
+  },
+  {
+    "id": "NA20901",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3114,
+      "ivc": 0.3538,
+      "aasi": 0.3348
+    }
+  },
+  {
+    "id": "NA20902",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2605,
+      "ivc": 0.3434,
+      "aasi": 0.396
+    }
+  },
+  {
+    "id": "NA20903",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.3066,
+      "ivc": 0.4032,
+      "aasi": 0.2902
+    }
+  },
+  {
+    "id": "NA20904",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.4454,
+      "ivc": 0.3451,
+      "aasi": 0.2095
+    }
+  },
+  {
+    "id": "NA20906",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2295,
+      "ivc": 0.3591,
+      "aasi": 0.4113
+    }
+  },
+  {
+    "id": "NA20908",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2674,
+      "ivc": 0.3231,
+      "aasi": 0.4095
+    }
+  },
+  {
+    "id": "NA20910",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.4221,
+      "ivc": 0.4017,
+      "aasi": 0.1762
+    }
+  },
+  {
+    "id": "NA20911",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2103,
+      "ivc": 0.4371,
+      "aasi": 0.3526
+    }
+  },
+  {
+    "id": "NA21086",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.1753,
+      "ivc": 0.4594,
+      "aasi": 0.3653
+    }
+  },
+  {
+    "id": "NA21088",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2575,
+      "ivc": 0.3961,
+      "aasi": 0.3465
+    }
+  },
+  {
+    "id": "NA21089",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2077,
+      "ivc": 0.4437,
+      "aasi": 0.3486
+    }
+  },
+  {
+    "id": "NA21090",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2238,
+      "ivc": 0.3967,
+      "aasi": 0.3794
+    }
+  },
+  {
+    "id": "NA21091",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2495,
+      "ivc": 0.3832,
+      "aasi": 0.3673
+    }
+  },
+  {
+    "id": "NA21092",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2835,
+      "ivc": 0.3802,
+      "aasi": 0.3362
+    }
+  },
+  {
+    "id": "NA21094",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2624,
+      "ivc": 0.3544,
+      "aasi": 0.3832
+    }
+  },
+  {
+    "id": "NA21097",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2562,
+      "ivc": 0.4278,
+      "aasi": 0.316
+    }
+  },
+  {
+    "id": "NA21098",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2085,
+      "ivc": 0.4053,
+      "aasi": 0.3862
+    }
+  },
+  {
+    "id": "NA21099",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2534,
+      "ivc": 0.3992,
+      "aasi": 0.3474
+    }
+  },
+  {
+    "id": "NA21100",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2424,
+      "ivc": 0.3888,
+      "aasi": 0.3688
+    }
+  },
+  {
+    "id": "NA21101",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2062,
+      "ivc": 0.43,
+      "aasi": 0.3637
+    }
+  },
+  {
+    "id": "NA21102",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2231,
+      "ivc": 0.4168,
+      "aasi": 0.3601
+    }
+  },
+  {
+    "id": "NA21103",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2767,
+      "ivc": 0.3495,
+      "aasi": 0.3738
+    }
+  },
+  {
+    "id": "NA21104",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.1993,
+      "ivc": 0.4241,
+      "aasi": 0.3766
+    }
+  },
+  {
+    "id": "NA21105",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2954,
+      "ivc": 0.3524,
+      "aasi": 0.3523
+    }
+  },
+  {
+    "id": "NA21106",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2561,
+      "ivc": 0.3585,
+      "aasi": 0.3853
+    }
+  },
+  {
+    "id": "NA21107",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2847,
+      "ivc": 0.3861,
+      "aasi": 0.3293
+    }
+  },
+  {
+    "id": "NA21108",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.4762,
+      "ivc": 0.2894,
+      "aasi": 0.2344
+    }
+  },
+  {
+    "id": "NA21110",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2442,
+      "ivc": 0.4171,
+      "aasi": 0.3387
+    }
+  },
+  {
+    "id": "NA21111",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2513,
+      "ivc": 0.3916,
+      "aasi": 0.357
+    }
+  },
+  {
+    "id": "NA21112",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2662,
+      "ivc": 0.3545,
+      "aasi": 0.3794
+    }
+  },
+  {
+    "id": "NA21113",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2359,
+      "ivc": 0.3958,
+      "aasi": 0.3683
+    }
+  },
+  {
+    "id": "NA21115",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2804,
+      "ivc": 0.3589,
+      "aasi": 0.3607
+    }
+  },
+  {
+    "id": "NA21116",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2716,
+      "ivc": 0.3847,
+      "aasi": 0.3437
+    }
+  },
+  {
+    "id": "NA21117",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.282,
+      "ivc": 0.3583,
+      "aasi": 0.3597
+    }
+  },
+  {
+    "id": "NA21118",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2604,
+      "ivc": 0.3612,
+      "aasi": 0.3784
+    }
+  },
+  {
+    "id": "NA21119",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2089,
+      "ivc": 0.4167,
+      "aasi": 0.3744
+    }
+  },
+  {
+    "id": "NA21120",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2876,
+      "ivc": 0.424,
+      "aasi": 0.2885
+    }
+  },
+  {
+    "id": "NA21122",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2378,
+      "ivc": 0.3865,
+      "aasi": 0.3757
+    }
+  },
+  {
+    "id": "NA21123",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.208,
+      "ivc": 0.4481,
+      "aasi": 0.3439
+    }
+  },
+  {
+    "id": "NA21125",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2727,
+      "ivc": 0.3231,
+      "aasi": 0.4042
+    }
+  },
+  {
+    "id": "NA21127",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.1907,
+      "ivc": 0.4449,
+      "aasi": 0.3644
+    }
+  },
+  {
+    "id": "NA21128",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2573,
+      "ivc": 0.3559,
+      "aasi": 0.3868
+    }
+  },
+  {
+    "id": "NA21130",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2817,
+      "ivc": 0.3417,
+      "aasi": 0.3767
+    }
+  },
+  {
+    "id": "NA21133",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2649,
+      "ivc": 0.3692,
+      "aasi": 0.3658
+    }
+  },
+  {
+    "id": "NA21135",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2868,
+      "ivc": 0.3318,
+      "aasi": 0.3813
+    }
+  },
+  {
+    "id": "NA21137",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2006,
+      "ivc": 0.4379,
+      "aasi": 0.3615
+    }
+  },
+  {
+    "id": "NA21141",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2397,
+      "ivc": 0.3834,
+      "aasi": 0.377
+    }
+  },
+  {
+    "id": "NA21142",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2715,
+      "ivc": 0.3742,
+      "aasi": 0.3543
+    }
+  },
+  {
+    "id": "NA21143",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2163,
+      "ivc": 0.3904,
+      "aasi": 0.3934
+    }
+  },
+  {
+    "id": "NA21144",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2013,
+      "ivc": 0.4452,
+      "aasi": 0.3536
+    }
+  },
+  {
+    "id": "NA20863",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2235,
+      "ivc": 0.4454,
+      "aasi": 0.3312
+    }
+  },
+  {
+    "id": "NA20864",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.4102,
+      "ivc": 0.3463,
+      "aasi": 0.2436
+    }
+  },
+  {
+    "id": "NA20867",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2203,
+      "ivc": 0.4237,
+      "aasi": 0.3559
+    }
+  },
+  {
+    "id": "NA20868",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2614,
+      "ivc": 0.331,
+      "aasi": 0.4076
+    }
+  },
+  {
+    "id": "NA20905",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2885,
+      "ivc": 0.373,
+      "aasi": 0.3385
+    }
+  },
+  {
+    "id": "NA21087",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2292,
+      "ivc": 0.4207,
+      "aasi": 0.3501
+    }
+  },
+  {
+    "id": "NA21093",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.1745,
+      "ivc": 0.4396,
+      "aasi": 0.3859
+    }
+  },
+  {
+    "id": "NA21095",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.227,
+      "ivc": 0.3924,
+      "aasi": 0.3806
+    }
+  },
+  {
+    "id": "NA21114",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2525,
+      "ivc": 0.3727,
+      "aasi": 0.3747
+    }
+  },
+  {
+    "id": "NA21124",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2002,
+      "ivc": 0.4364,
+      "aasi": 0.3634
+    }
+  },
+  {
+    "id": "NA21126",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.1911,
+      "ivc": 0.4538,
+      "aasi": 0.355
+    }
+  },
+  {
+    "id": "NA21129",
+    "population": "GIH",
+    "region": "Gujarat",
+    "globalAncestry": {
+      "steppe": 0.2378,
+      "ivc": 0.392,
+      "aasi": 0.3702
+    }
+  },
+  {
+    "id": "HG02490",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4284,
+      "ivc": 0.3606,
+      "aasi": 0.211
+    }
+  },
+  {
+    "id": "HG02491",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.194,
+      "ivc": 0.5478,
+      "aasi": 0.2582
+    }
+  },
+  {
+    "id": "HG02600",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3178,
+      "ivc": 0.3283,
+      "aasi": 0.354
+    }
+  },
+  {
+    "id": "HG02601",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2946,
+      "ivc": 0.3834,
+      "aasi": 0.322
+    }
+  },
+  {
+    "id": "HG02603",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3921,
+      "ivc": 0.3807,
+      "aasi": 0.2271
+    }
+  },
+  {
+    "id": "HG02604",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2767,
+      "ivc": 0.522,
+      "aasi": 0.2013
+    }
+  },
+  {
+    "id": "HG02654",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4194,
+      "ivc": 0.402,
+      "aasi": 0.1786
+    }
+  },
+  {
+    "id": "HG02655",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3894,
+      "ivc": 0.4464,
+      "aasi": 0.1642
+    }
+  },
+  {
+    "id": "HG02657",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2943,
+      "ivc": 0.4174,
+      "aasi": 0.2883
+    }
+  },
+  {
+    "id": "HG02658",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3225,
+      "ivc": 0.3977,
+      "aasi": 0.2798
+    }
+  },
+  {
+    "id": "HG02660",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3602,
+      "ivc": 0.4113,
+      "aasi": 0.2285
+    }
+  },
+  {
+    "id": "HG02661",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3195,
+      "ivc": 0.4179,
+      "aasi": 0.2627
+    }
+  },
+  {
+    "id": "HG02684",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2929,
+      "ivc": 0.3246,
+      "aasi": 0.3826
+    }
+  },
+  {
+    "id": "HG02685",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2821,
+      "ivc": 0.3752,
+      "aasi": 0.3428
+    }
+  },
+  {
+    "id": "HG02687",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2215,
+      "ivc": 0.3832,
+      "aasi": 0.3953
+    }
+  },
+  {
+    "id": "HG02688",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3107,
+      "ivc": 0.2864,
+      "aasi": 0.403
+    }
+  },
+  {
+    "id": "HG02697",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3576,
+      "ivc": 0.4359,
+      "aasi": 0.2065
+    }
+  },
+  {
+    "id": "HG02733",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2655,
+      "ivc": 0.5123,
+      "aasi": 0.2221
+    }
+  },
+  {
+    "id": "HG02734",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3891,
+      "ivc": 0.3854,
+      "aasi": 0.2255
+    }
+  },
+  {
+    "id": "HG02724",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2551,
+      "ivc": 0.3244,
+      "aasi": 0.4205
+    }
+  },
+  {
+    "id": "HG02725",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2489,
+      "ivc": 0.3315,
+      "aasi": 0.4196
+    }
+  },
+  {
+    "id": "HG02727",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2268,
+      "ivc": 0.3663,
+      "aasi": 0.4069
+    }
+  },
+  {
+    "id": "HG02728",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2399,
+      "ivc": 0.3254,
+      "aasi": 0.4347
+    }
+  },
+  {
+    "id": "HG02783",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2286,
+      "ivc": 0.3645,
+      "aasi": 0.4069
+    }
+  },
+  {
+    "id": "HG02784",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2689,
+      "ivc": 0.3117,
+      "aasi": 0.4194
+    }
+  },
+  {
+    "id": "HG02786",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2101,
+      "ivc": 0.3648,
+      "aasi": 0.4251
+    }
+  },
+  {
+    "id": "HG02787",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2485,
+      "ivc": 0.3292,
+      "aasi": 0.4223
+    }
+  },
+  {
+    "id": "HG02789",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2801,
+      "ivc": 0.2966,
+      "aasi": 0.4233
+    }
+  },
+  {
+    "id": "HG02790",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2584,
+      "ivc": 0.3101,
+      "aasi": 0.4314
+    }
+  },
+  {
+    "id": "HG03234",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3826,
+      "ivc": 0.421,
+      "aasi": 0.1964
+    }
+  },
+  {
+    "id": "HG03235",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3135,
+      "ivc": 0.4507,
+      "aasi": 0.2358
+    }
+  },
+  {
+    "id": "HG03488",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3985,
+      "ivc": 0.3277,
+      "aasi": 0.2738
+    }
+  },
+  {
+    "id": "HG03490",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3222,
+      "ivc": 0.4661,
+      "aasi": 0.2117
+    }
+  },
+  {
+    "id": "HG03491",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2605,
+      "ivc": 0.3597,
+      "aasi": 0.3797
+    }
+  },
+  {
+    "id": "HG03619",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2044,
+      "ivc": 0.657,
+      "aasi": 0.1387
+    }
+  },
+  {
+    "id": "HG03634",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4629,
+      "ivc": 0.3564,
+      "aasi": 0.1807
+    }
+  },
+  {
+    "id": "HG03667",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.1808,
+      "ivc": 0.3686,
+      "aasi": 0.4505
+    }
+  },
+  {
+    "id": "HG03668",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3281,
+      "ivc": 0.3246,
+      "aasi": 0.3472
+    }
+  },
+  {
+    "id": "HG03015",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2963,
+      "ivc": 0.2882,
+      "aasi": 0.4156
+    }
+  },
+  {
+    "id": "HG03016",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.1402,
+      "ivc": 0.4389,
+      "aasi": 0.4209
+    }
+  },
+  {
+    "id": "HG03702",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.1735,
+      "ivc": 0.4557,
+      "aasi": 0.3709
+    }
+  },
+  {
+    "id": "HG03703",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3007,
+      "ivc": 0.3344,
+      "aasi": 0.3649
+    }
+  },
+  {
+    "id": "HG03708",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2776,
+      "ivc": 0.3872,
+      "aasi": 0.3352
+    }
+  },
+  {
+    "id": "HG03709",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3041,
+      "ivc": 0.2853,
+      "aasi": 0.4106
+    }
+  },
+  {
+    "id": "HG03006",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.233,
+      "ivc": 0.2128,
+      "aasi": 0.5542
+    }
+  },
+  {
+    "id": "HG03007",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1435,
+      "ivc": 0.3227,
+      "aasi": 0.5339
+    }
+  },
+  {
+    "id": "HG03615",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.226,
+      "ivc": 0.1659,
+      "aasi": 0.6081
+    }
+  },
+  {
+    "id": "HG03616",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2256,
+      "ivc": 0.193,
+      "aasi": 0.5814
+    }
+  },
+  {
+    "id": "HG03793",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1967,
+      "ivc": 0.2672,
+      "aasi": 0.5361
+    }
+  },
+  {
+    "id": "HG03796",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.185,
+      "ivc": 0.1004,
+      "aasi": 0.7146
+    }
+  },
+  {
+    "id": "HG03800",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1528,
+      "ivc": 0.1644,
+      "aasi": 0.6829
+    }
+  },
+  {
+    "id": "HG03803",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2009,
+      "ivc": 0.2291,
+      "aasi": 0.57
+    }
+  },
+  {
+    "id": "HG03802",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2178,
+      "ivc": 0.221,
+      "aasi": 0.5612
+    }
+  },
+  {
+    "id": "HG03815",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2523,
+      "ivc": 0.133,
+      "aasi": 0.6146
+    }
+  },
+  {
+    "id": "HG03814",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1222,
+      "ivc": 0.2343,
+      "aasi": 0.6435
+    }
+  },
+  {
+    "id": "HG03824",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.197,
+      "ivc": 0.1575,
+      "aasi": 0.6454
+    }
+  },
+  {
+    "id": "HG03823",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1284,
+      "ivc": 0.3137,
+      "aasi": 0.5578
+    }
+  },
+  {
+    "id": "HG03826",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2418,
+      "ivc": 0.1813,
+      "aasi": 0.5769
+    }
+  },
+  {
+    "id": "HG03830",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1815,
+      "ivc": 0.184,
+      "aasi": 0.6345
+    }
+  },
+  {
+    "id": "HG03829",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2124,
+      "ivc": 0.1544,
+      "aasi": 0.6332
+    }
+  },
+  {
+    "id": "HG03833",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2313,
+      "ivc": 0.1753,
+      "aasi": 0.5935
+    }
+  },
+  {
+    "id": "HG03832",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2301,
+      "ivc": 0.1725,
+      "aasi": 0.5974
+    }
+  },
+  {
+    "id": "HG03914",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2381,
+      "ivc": 0.1618,
+      "aasi": 0.6001
+    }
+  },
+  {
+    "id": "HG03913",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2342,
+      "ivc": 0.1928,
+      "aasi": 0.573
+    }
+  },
+  {
+    "id": "HG03941",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1324,
+      "ivc": 0.3806,
+      "aasi": 0.487
+    }
+  },
+  {
+    "id": "HG03940",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.141,
+      "ivc": 0.3875,
+      "aasi": 0.4715
+    }
+  },
+  {
+    "id": "HG04155",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1983,
+      "ivc": 0.1873,
+      "aasi": 0.6144
+    }
+  },
+  {
+    "id": "HG04156",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2223,
+      "ivc": 0.206,
+      "aasi": 0.5717
+    }
+  },
+  {
+    "id": "HG03644",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.178,
+      "ivc": 0.4026,
+      "aasi": 0.4194
+    }
+  },
+  {
+    "id": "HG03643",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1579,
+      "ivc": 0.4346,
+      "aasi": 0.4074
+    }
+  },
+  {
+    "id": "HG03679",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1953,
+      "ivc": 0.3956,
+      "aasi": 0.409
+    }
+  },
+  {
+    "id": "HG03642",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1425,
+      "ivc": 0.3651,
+      "aasi": 0.4924
+    }
+  },
+  {
+    "id": "HG03673",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1652,
+      "ivc": 0.4403,
+      "aasi": 0.3945
+    }
+  },
+  {
+    "id": "HG03684",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1368,
+      "ivc": 0.3905,
+      "aasi": 0.4727
+    }
+  },
+  {
+    "id": "HG03885",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1634,
+      "ivc": 0.4372,
+      "aasi": 0.3994
+    }
+  },
+  {
+    "id": "HG03886",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1332,
+      "ivc": 0.4536,
+      "aasi": 0.4132
+    }
+  },
+  {
+    "id": "HG03692",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1682,
+      "ivc": 0.3785,
+      "aasi": 0.4533
+    }
+  },
+  {
+    "id": "HG03693",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1635,
+      "ivc": 0.3925,
+      "aasi": 0.4439
+    }
+  },
+  {
+    "id": "HG03740",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1295,
+      "ivc": 0.4323,
+      "aasi": 0.4382
+    }
+  },
+  {
+    "id": "HG03741",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1818,
+      "ivc": 0.3638,
+      "aasi": 0.4544
+    }
+  },
+  {
+    "id": "HG03884",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.174,
+      "ivc": 0.4213,
+      "aasi": 0.4047
+    }
+  },
+  {
+    "id": "HG03743",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1243,
+      "ivc": 0.3634,
+      "aasi": 0.5123
+    }
+  },
+  {
+    "id": "HG03757",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1216,
+      "ivc": 0.3935,
+      "aasi": 0.4849
+    }
+  },
+  {
+    "id": "HG03746",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.2779,
+      "ivc": 0.4404,
+      "aasi": 0.2817
+    }
+  },
+  {
+    "id": "HG03888",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.3614,
+      "ivc": 0.319,
+      "aasi": 0.3196
+    }
+  },
+  {
+    "id": "HG03750",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1496,
+      "ivc": 0.4577,
+      "aasi": 0.3927
+    }
+  },
+  {
+    "id": "HG03756",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.145,
+      "ivc": 0.4557,
+      "aasi": 0.3993
+    }
+  },
+  {
+    "id": "HG03844",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1742,
+      "ivc": 0.3926,
+      "aasi": 0.4332
+    }
+  },
+  {
+    "id": "HG04006",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.192,
+      "ivc": 0.3287,
+      "aasi": 0.4793
+    }
+  },
+  {
+    "id": "HG03838",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1508,
+      "ivc": 0.4241,
+      "aasi": 0.4251
+    }
+  },
+  {
+    "id": "HG03849",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1659,
+      "ivc": 0.4037,
+      "aasi": 0.4304
+    }
+  },
+  {
+    "id": "HG03950",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.148,
+      "ivc": 0.3606,
+      "aasi": 0.4914
+    }
+  },
+  {
+    "id": "HG03858",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1915,
+      "ivc": 0.3216,
+      "aasi": 0.4869
+    }
+  },
+  {
+    "id": "HG03887",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1595,
+      "ivc": 0.446,
+      "aasi": 0.3945
+    }
+  },
+  {
+    "id": "HG03986",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1758,
+      "ivc": 0.4215,
+      "aasi": 0.4027
+    }
+  },
+  {
+    "id": "HG03896",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1094,
+      "ivc": 0.4244,
+      "aasi": 0.4662
+    }
+  },
+  {
+    "id": "HG03898",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1766,
+      "ivc": 0.3992,
+      "aasi": 0.4242
+    }
+  },
+  {
+    "id": "HG03900",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1487,
+      "ivc": 0.4306,
+      "aasi": 0.4207
+    }
+  },
+  {
+    "id": "HG03943",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1416,
+      "ivc": 0.4371,
+      "aasi": 0.4212
+    }
+  },
+  {
+    "id": "HG03713",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2597,
+      "ivc": 0.4341,
+      "aasi": 0.3061
+    }
+  },
+  {
+    "id": "HG03716",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.0783,
+      "ivc": 0.6117,
+      "aasi": 0.31
+    }
+  },
+  {
+    "id": "HG03714",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.3783,
+      "ivc": 0.3202,
+      "aasi": 0.3015
+    }
+  },
+  {
+    "id": "HG03717",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1203,
+      "ivc": 0.4139,
+      "aasi": 0.4658
+    }
+  },
+  {
+    "id": "HG03722",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1511,
+      "ivc": 0.399,
+      "aasi": 0.4499
+    }
+  },
+  {
+    "id": "HG03730",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1001,
+      "ivc": 0.3878,
+      "aasi": 0.5121
+    }
+  },
+  {
+    "id": "HG03727",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1947,
+      "ivc": 0.4317,
+      "aasi": 0.3736
+    }
+  },
+  {
+    "id": "HG03729",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1502,
+      "ivc": 0.4647,
+      "aasi": 0.3851
+    }
+  },
+  {
+    "id": "HG03731",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.156,
+      "ivc": 0.4763,
+      "aasi": 0.3677
+    }
+  },
+  {
+    "id": "HG03771",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.188,
+      "ivc": 0.345,
+      "aasi": 0.4671
+    }
+  },
+  {
+    "id": "HG03770",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1382,
+      "ivc": 0.3233,
+      "aasi": 0.5385
+    }
+  },
+  {
+    "id": "HG03882",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1551,
+      "ivc": 0.4766,
+      "aasi": 0.3683
+    }
+  },
+  {
+    "id": "HG03781",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1813,
+      "ivc": 0.3871,
+      "aasi": 0.4316
+    }
+  },
+  {
+    "id": "HG03775",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2009,
+      "ivc": 0.409,
+      "aasi": 0.3901
+    }
+  },
+  {
+    "id": "HG03773",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1223,
+      "ivc": 0.3993,
+      "aasi": 0.4784
+    }
+  },
+  {
+    "id": "HG03772",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1037,
+      "ivc": 0.4125,
+      "aasi": 0.4838
+    }
+  },
+  {
+    "id": "HG03786",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1289,
+      "ivc": 0.4147,
+      "aasi": 0.4564
+    }
+  },
+  {
+    "id": "HG03784",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1248,
+      "ivc": 0.4254,
+      "aasi": 0.4497
+    }
+  },
+  {
+    "id": "HG03787",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1279,
+      "ivc": 0.4178,
+      "aasi": 0.4543
+    }
+  },
+  {
+    "id": "HG03788",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.0139,
+      "ivc": 0.5867,
+      "aasi": 0.3995
+    }
+  },
+  {
+    "id": "HG03789",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2771,
+      "ivc": 0.384,
+      "aasi": 0.3389
+    }
+  },
+  {
+    "id": "HG03864",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1767,
+      "ivc": 0.4383,
+      "aasi": 0.3849
+    }
+  },
+  {
+    "id": "HG03869",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1434,
+      "ivc": 0.4596,
+      "aasi": 0.397
+    }
+  },
+  {
+    "id": "HG03862",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1789,
+      "ivc": 0.4727,
+      "aasi": 0.3485
+    }
+  },
+  {
+    "id": "HG03874",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2445,
+      "ivc": 0.3055,
+      "aasi": 0.45
+    }
+  },
+  {
+    "id": "HG03978",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1292,
+      "ivc": 0.3893,
+      "aasi": 0.4816
+    }
+  },
+  {
+    "id": "HG03971",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1994,
+      "ivc": 0.4228,
+      "aasi": 0.3778
+    }
+  },
+  {
+    "id": "HG03974",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1517,
+      "ivc": 0.4745,
+      "aasi": 0.3737
+    }
+  },
+  {
+    "id": "HG03976",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2194,
+      "ivc": 0.3638,
+      "aasi": 0.4167
+    }
+  },
+  {
+    "id": "HG03973",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.158,
+      "ivc": 0.4637,
+      "aasi": 0.3783
+    }
+  },
+  {
+    "id": "HG04002",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1767,
+      "ivc": 0.4318,
+      "aasi": 0.3914
+    }
+  },
+  {
+    "id": "HG04017",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1215,
+      "ivc": 0.4259,
+      "aasi": 0.4526
+    }
+  },
+  {
+    "id": "HG04026",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1079,
+      "ivc": 0.4103,
+      "aasi": 0.4818
+    }
+  },
+  {
+    "id": "HG03237",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4484,
+      "ivc": 0.3818,
+      "aasi": 0.1698
+    }
+  },
+  {
+    "id": "HG03238",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.469,
+      "ivc": 0.3985,
+      "aasi": 0.1325
+    }
+  },
+  {
+    "id": "HG03607",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2065,
+      "ivc": 0.1961,
+      "aasi": 0.5974
+    }
+  },
+  {
+    "id": "HG03805",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2114,
+      "ivc": 0.188,
+      "aasi": 0.6005
+    }
+  },
+  {
+    "id": "HG03908",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2102,
+      "ivc": 0.2667,
+      "aasi": 0.5231
+    }
+  },
+  {
+    "id": "HG03907",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1746,
+      "ivc": 0.2553,
+      "aasi": 0.5702
+    }
+  },
+  {
+    "id": "HG03926",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1686,
+      "ivc": 0.2257,
+      "aasi": 0.6057
+    }
+  },
+  {
+    "id": "HG03925",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2206,
+      "ivc": 0.1931,
+      "aasi": 0.5863
+    }
+  },
+  {
+    "id": "HG03595",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2622,
+      "ivc": 0.1497,
+      "aasi": 0.5881
+    }
+  },
+  {
+    "id": "HG03809",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.212,
+      "ivc": 0.2065,
+      "aasi": 0.5815
+    }
+  },
+  {
+    "id": "HG03808",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2114,
+      "ivc": 0.1743,
+      "aasi": 0.6143
+    }
+  },
+  {
+    "id": "HG03009",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1074,
+      "ivc": 0.3378,
+      "aasi": 0.5548
+    }
+  },
+  {
+    "id": "HG03812",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.248,
+      "ivc": 0.1703,
+      "aasi": 0.5817
+    }
+  },
+  {
+    "id": "HG03817",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2446,
+      "ivc": 0.1823,
+      "aasi": 0.5731
+    }
+  },
+  {
+    "id": "HG03902",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2213,
+      "ivc": 0.2251,
+      "aasi": 0.5536
+    }
+  },
+  {
+    "id": "HG03012",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.189,
+      "ivc": 0.2433,
+      "aasi": 0.5677
+    }
+  },
+  {
+    "id": "HG03905",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2509,
+      "ivc": 0.1737,
+      "aasi": 0.5754
+    }
+  },
+  {
+    "id": "HG03911",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2442,
+      "ivc": 0.2185,
+      "aasi": 0.5373
+    }
+  },
+  {
+    "id": "HG03910",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2386,
+      "ivc": 0.1546,
+      "aasi": 0.6068
+    }
+  },
+  {
+    "id": "HG03916",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1888,
+      "ivc": 0.2065,
+      "aasi": 0.6047
+    }
+  },
+  {
+    "id": "HG03919",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.3068,
+      "ivc": 0.2709,
+      "aasi": 0.4222
+    }
+  },
+  {
+    "id": "HG03928",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.202,
+      "ivc": 0.2299,
+      "aasi": 0.5681
+    }
+  },
+  {
+    "id": "HG03931",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2052,
+      "ivc": 0.1706,
+      "aasi": 0.6242
+    }
+  },
+  {
+    "id": "HG03585",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2278,
+      "ivc": 0.1914,
+      "aasi": 0.5808
+    }
+  },
+  {
+    "id": "HG03937",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1967,
+      "ivc": 0.2211,
+      "aasi": 0.5821
+    }
+  },
+  {
+    "id": "HG03934",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2111,
+      "ivc": 0.1921,
+      "aasi": 0.5968
+    }
+  },
+  {
+    "id": "HG04146",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2358,
+      "ivc": 0.1698,
+      "aasi": 0.5944
+    }
+  },
+  {
+    "id": "HG03589",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.213,
+      "ivc": 0.2257,
+      "aasi": 0.5612
+    }
+  },
+  {
+    "id": "HG04159",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.0704,
+      "ivc": 0.3676,
+      "aasi": 0.562
+    }
+  },
+  {
+    "id": "HG03593",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2674,
+      "ivc": 0.1373,
+      "aasi": 0.5953
+    }
+  },
+  {
+    "id": "HG04186",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1323,
+      "ivc": 0.4021,
+      "aasi": 0.4655
+    }
+  },
+  {
+    "id": "HG03598",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.182,
+      "ivc": 0.256,
+      "aasi": 0.562
+    }
+  },
+  {
+    "id": "HG03755",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1655,
+      "ivc": 0.4062,
+      "aasi": 0.4283
+    }
+  },
+  {
+    "id": "HG03850",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1109,
+      "ivc": 0.4871,
+      "aasi": 0.4019
+    }
+  },
+  {
+    "id": "HG03894",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1482,
+      "ivc": 0.4339,
+      "aasi": 0.4179
+    }
+  },
+  {
+    "id": "HG03897",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.176,
+      "ivc": 0.4392,
+      "aasi": 0.3847
+    }
+  },
+  {
+    "id": "HG03944",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.2297,
+      "ivc": 0.3621,
+      "aasi": 0.4082
+    }
+  },
+  {
+    "id": "HG03646",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.18,
+      "ivc": 0.3738,
+      "aasi": 0.4462
+    }
+  },
+  {
+    "id": "HG03645",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1629,
+      "ivc": 0.3925,
+      "aasi": 0.4446
+    }
+  },
+  {
+    "id": "HG03999",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1736,
+      "ivc": 0.3722,
+      "aasi": 0.4542
+    }
+  },
+  {
+    "id": "HG03672",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.2075,
+      "ivc": 0.4149,
+      "aasi": 0.3776
+    }
+  },
+  {
+    "id": "HG03680",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1655,
+      "ivc": 0.4076,
+      "aasi": 0.427
+    }
+  },
+  {
+    "id": "HG03681",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1749,
+      "ivc": 0.4051,
+      "aasi": 0.42
+    }
+  },
+  {
+    "id": "HG03685",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.2054,
+      "ivc": 0.3637,
+      "aasi": 0.4309
+    }
+  },
+  {
+    "id": "HG03686",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1461,
+      "ivc": 0.3892,
+      "aasi": 0.4647
+    }
+  },
+  {
+    "id": "HG03687",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1752,
+      "ivc": 0.4278,
+      "aasi": 0.397
+    }
+  },
+  {
+    "id": "HG03689",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1437,
+      "ivc": 0.4177,
+      "aasi": 0.4386
+    }
+  },
+  {
+    "id": "HG03690",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1392,
+      "ivc": 0.4504,
+      "aasi": 0.4104
+    }
+  },
+  {
+    "id": "HG03691",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1508,
+      "ivc": 0.3872,
+      "aasi": 0.462
+    }
+  },
+  {
+    "id": "HG03694",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.328,
+      "ivc": 0.2022,
+      "aasi": 0.4697
+    }
+  },
+  {
+    "id": "HG03695",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1762,
+      "ivc": 0.3864,
+      "aasi": 0.4374
+    }
+  },
+  {
+    "id": "HG03696",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1679,
+      "ivc": 0.4033,
+      "aasi": 0.4287
+    }
+  },
+  {
+    "id": "HG03697",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1492,
+      "ivc": 0.4175,
+      "aasi": 0.4332
+    }
+  },
+  {
+    "id": "HG03698",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.229,
+      "ivc": 0.3503,
+      "aasi": 0.4208
+    }
+  },
+  {
+    "id": "HG03711",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.17,
+      "ivc": 0.4303,
+      "aasi": 0.3997
+    }
+  },
+  {
+    "id": "HG03733",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.187,
+      "ivc": 0.3773,
+      "aasi": 0.4357
+    }
+  },
+  {
+    "id": "HG03736",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1615,
+      "ivc": 0.4218,
+      "aasi": 0.4167
+    }
+  },
+  {
+    "id": "HG03738",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1494,
+      "ivc": 0.4692,
+      "aasi": 0.3814
+    }
+  },
+  {
+    "id": "HG03744",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1573,
+      "ivc": 0.3948,
+      "aasi": 0.4479
+    }
+  },
+  {
+    "id": "HG03745",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1338,
+      "ivc": 0.4432,
+      "aasi": 0.4231
+    }
+  },
+  {
+    "id": "HG03752",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.2127,
+      "ivc": 0.3775,
+      "aasi": 0.4098
+    }
+  },
+  {
+    "id": "HG03753",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1869,
+      "ivc": 0.3804,
+      "aasi": 0.4327
+    }
+  },
+  {
+    "id": "HG03760",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.2098,
+      "ivc": 0.3728,
+      "aasi": 0.4174
+    }
+  },
+  {
+    "id": "HG03836",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1936,
+      "ivc": 0.4152,
+      "aasi": 0.3912
+    }
+  },
+  {
+    "id": "HG03837",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.169,
+      "ivc": 0.4458,
+      "aasi": 0.3852
+    }
+  },
+  {
+    "id": "HG03846",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1419,
+      "ivc": 0.4463,
+      "aasi": 0.4118
+    }
+  },
+  {
+    "id": "HG03848",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1534,
+      "ivc": 0.4166,
+      "aasi": 0.43
+    }
+  },
+  {
+    "id": "HG03851",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1916,
+      "ivc": 0.3945,
+      "aasi": 0.4139
+    }
+  },
+  {
+    "id": "HG03856",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1001,
+      "ivc": 0.3716,
+      "aasi": 0.5283
+    }
+  },
+  {
+    "id": "HG03895",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1663,
+      "ivc": 0.4512,
+      "aasi": 0.3825
+    }
+  },
+  {
+    "id": "HG03890",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1758,
+      "ivc": 0.3942,
+      "aasi": 0.43
+    }
+  },
+  {
+    "id": "HG04033",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1547,
+      "ivc": 0.3987,
+      "aasi": 0.4465
+    }
+  },
+  {
+    "id": "HG03947",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1585,
+      "ivc": 0.4149,
+      "aasi": 0.4266
+    }
+  },
+  {
+    "id": "HG03953",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.17,
+      "ivc": 0.4437,
+      "aasi": 0.3864
+    }
+  },
+  {
+    "id": "HG03949",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1614,
+      "ivc": 0.4268,
+      "aasi": 0.4118
+    }
+  },
+  {
+    "id": "HG04035",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1576,
+      "ivc": 0.4291,
+      "aasi": 0.4133
+    }
+  },
+  {
+    "id": "HG04029",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1784,
+      "ivc": 0.4307,
+      "aasi": 0.3908
+    }
+  },
+  {
+    "id": "HG04042",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1519,
+      "ivc": 0.4649,
+      "aasi": 0.3832
+    }
+  },
+  {
+    "id": "HG04099",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1559,
+      "ivc": 0.4481,
+      "aasi": 0.3961
+    }
+  },
+  {
+    "id": "HG03977",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1001,
+      "ivc": 0.3988,
+      "aasi": 0.5011
+    }
+  },
+  {
+    "id": "HG03780",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2095,
+      "ivc": 0.436,
+      "aasi": 0.3545
+    }
+  },
+  {
+    "id": "HG03718",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1329,
+      "ivc": 0.415,
+      "aasi": 0.4521
+    }
+  },
+  {
+    "id": "HG04018",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1693,
+      "ivc": 0.4807,
+      "aasi": 0.35
+    }
+  },
+  {
+    "id": "HG03742",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1719,
+      "ivc": 0.3697,
+      "aasi": 0.4583
+    }
+  },
+  {
+    "id": "HG03779",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2016,
+      "ivc": 0.3952,
+      "aasi": 0.4032
+    }
+  },
+  {
+    "id": "HG03777",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1925,
+      "ivc": 0.4498,
+      "aasi": 0.3577
+    }
+  },
+  {
+    "id": "HG03785",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1089,
+      "ivc": 0.4219,
+      "aasi": 0.4692
+    }
+  },
+  {
+    "id": "HG03790",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1435,
+      "ivc": 0.4999,
+      "aasi": 0.3566
+    }
+  },
+  {
+    "id": "HG03792",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.0536,
+      "ivc": 0.5835,
+      "aasi": 0.3629
+    }
+  },
+  {
+    "id": "HG03782",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2064,
+      "ivc": 0.4062,
+      "aasi": 0.3874
+    }
+  },
+  {
+    "id": "HG03861",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1133,
+      "ivc": 0.4294,
+      "aasi": 0.4572
+    }
+  },
+  {
+    "id": "HG03863",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1644,
+      "ivc": 0.4787,
+      "aasi": 0.357
+    }
+  },
+  {
+    "id": "HG03872",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2135,
+      "ivc": 0.4314,
+      "aasi": 0.3551
+    }
+  },
+  {
+    "id": "HG03870",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1925,
+      "ivc": 0.4313,
+      "aasi": 0.3762
+    }
+  },
+  {
+    "id": "HG03867",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1391,
+      "ivc": 0.3527,
+      "aasi": 0.5082
+    }
+  },
+  {
+    "id": "HG03963",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1618,
+      "ivc": 0.3991,
+      "aasi": 0.4391
+    }
+  },
+  {
+    "id": "HG03960",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.193,
+      "ivc": 0.3809,
+      "aasi": 0.4261
+    }
+  },
+  {
+    "id": "HG03968",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1619,
+      "ivc": 0.4647,
+      "aasi": 0.3735
+    }
+  },
+  {
+    "id": "HG03720",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1517,
+      "ivc": 0.3966,
+      "aasi": 0.4517
+    }
+  },
+  {
+    "id": "HG04019",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1788,
+      "ivc": 0.4306,
+      "aasi": 0.3906
+    }
+  },
+  {
+    "id": "HG04025",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1052,
+      "ivc": 0.4143,
+      "aasi": 0.4805
+    }
+  },
+  {
+    "id": "HG04020",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2516,
+      "ivc": 0.3655,
+      "aasi": 0.3829
+    }
+  },
+  {
+    "id": "HG04014",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1952,
+      "ivc": 0.3082,
+      "aasi": 0.4966
+    }
+  },
+  {
+    "id": "HG04015",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1737,
+      "ivc": 0.4114,
+      "aasi": 0.4149
+    }
+  },
+  {
+    "id": "HG04022",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1999,
+      "ivc": 0.395,
+      "aasi": 0.4051
+    }
+  },
+  {
+    "id": "HG04063",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1092,
+      "ivc": 0.4161,
+      "aasi": 0.4747
+    }
+  },
+  {
+    "id": "HG04093",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1927,
+      "ivc": 0.4257,
+      "aasi": 0.3816
+    }
+  },
+  {
+    "id": "HG04118",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1493,
+      "ivc": 0.4623,
+      "aasi": 0.3884
+    }
+  },
+  {
+    "id": "HG02493",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3249,
+      "ivc": 0.4865,
+      "aasi": 0.1885
+    }
+  },
+  {
+    "id": "HG02494",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.464,
+      "ivc": 0.3352,
+      "aasi": 0.2008
+    }
+  },
+  {
+    "id": "HG02648",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3422,
+      "ivc": 0.4531,
+      "aasi": 0.2047
+    }
+  },
+  {
+    "id": "HG02649",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4476,
+      "ivc": 0.4062,
+      "aasi": 0.1462
+    }
+  },
+  {
+    "id": "HG02651",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3938,
+      "ivc": 0.3717,
+      "aasi": 0.2345
+    }
+  },
+  {
+    "id": "HG02652",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4,
+      "ivc": 0.3588,
+      "aasi": 0.2412
+    }
+  },
+  {
+    "id": "HG02681",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4132,
+      "ivc": 0.4052,
+      "aasi": 0.1816
+    }
+  },
+  {
+    "id": "HG02682",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.45,
+      "ivc": 0.3694,
+      "aasi": 0.1806
+    }
+  },
+  {
+    "id": "HG02690",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4193,
+      "ivc": 0.4178,
+      "aasi": 0.163
+    }
+  },
+  {
+    "id": "HG02691",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.415,
+      "ivc": 0.4456,
+      "aasi": 0.1394
+    }
+  },
+  {
+    "id": "HG02699",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4485,
+      "ivc": 0.3687,
+      "aasi": 0.1828
+    }
+  },
+  {
+    "id": "HG02700",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4,
+      "ivc": 0.3923,
+      "aasi": 0.2076
+    }
+  },
+  {
+    "id": "HG02736",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2431,
+      "ivc": 0.5191,
+      "aasi": 0.2379
+    }
+  },
+  {
+    "id": "HG02737",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4143,
+      "ivc": 0.4185,
+      "aasi": 0.1672
+    }
+  },
+  {
+    "id": "HG02774",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2443,
+      "ivc": 0.4457,
+      "aasi": 0.31
+    }
+  },
+  {
+    "id": "HG02775",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3087,
+      "ivc": 0.2878,
+      "aasi": 0.4035
+    }
+  },
+  {
+    "id": "HG02792",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2268,
+      "ivc": 0.3295,
+      "aasi": 0.4438
+    }
+  },
+  {
+    "id": "HG02793",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2101,
+      "ivc": 0.3714,
+      "aasi": 0.4185
+    }
+  },
+  {
+    "id": "HG03228",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2469,
+      "ivc": 0.3523,
+      "aasi": 0.4008
+    }
+  },
+  {
+    "id": "HG03229",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2046,
+      "ivc": 0.4195,
+      "aasi": 0.376
+    }
+  },
+  {
+    "id": "HG03624",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3926,
+      "ivc": 0.4796,
+      "aasi": 0.1278
+    }
+  },
+  {
+    "id": "HG03625",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4878,
+      "ivc": 0.4083,
+      "aasi": 0.1039
+    }
+  },
+  {
+    "id": "HG03640",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2518,
+      "ivc": 0.3308,
+      "aasi": 0.4174
+    }
+  },
+  {
+    "id": "HG03649",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.406,
+      "ivc": 0.2652,
+      "aasi": 0.3287
+    }
+  },
+  {
+    "id": "HG03652",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2853,
+      "ivc": 0.3851,
+      "aasi": 0.3296
+    }
+  },
+  {
+    "id": "HG03653",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3196,
+      "ivc": 0.3509,
+      "aasi": 0.3295
+    }
+  },
+  {
+    "id": "HG03705",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2804,
+      "ivc": 0.2928,
+      "aasi": 0.4267
+    }
+  },
+  {
+    "id": "HG03706",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2917,
+      "ivc": 0.3606,
+      "aasi": 0.3477
+    }
+  },
+  {
+    "id": "HG03762",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.219,
+      "ivc": 0.3451,
+      "aasi": 0.4358
+    }
+  },
+  {
+    "id": "HG01593",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3846,
+      "ivc": 0.4687,
+      "aasi": 0.1467
+    }
+  },
+  {
+    "id": "HG02597",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3996,
+      "ivc": 0.443,
+      "aasi": 0.1574
+    }
+  },
+  {
+    "id": "HG02778",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2446,
+      "ivc": 0.3137,
+      "aasi": 0.4416
+    }
+  },
+  {
+    "id": "HG03021",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2547,
+      "ivc": 0.3179,
+      "aasi": 0.4274
+    }
+  },
+  {
+    "id": "HG03636",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3711,
+      "ivc": 0.341,
+      "aasi": 0.2878
+    }
+  },
+  {
+    "id": "HG03765",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3981,
+      "ivc": 0.3352,
+      "aasi": 0.2667
+    }
+  },
+  {
+    "id": "HG03767",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4137,
+      "ivc": 0.482,
+      "aasi": 0.1044
+    }
+  },
+  {
+    "id": "HG01583",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3787,
+      "ivc": 0.398,
+      "aasi": 0.2233
+    }
+  },
+  {
+    "id": "HG01586",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3587,
+      "ivc": 0.3988,
+      "aasi": 0.2425
+    }
+  },
+  {
+    "id": "HG01589",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3902,
+      "ivc": 0.4264,
+      "aasi": 0.1834
+    }
+  },
+  {
+    "id": "HG02694",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.4009,
+      "ivc": 0.51,
+      "aasi": 0.0891
+    }
+  },
+  {
+    "id": "HG02731",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.341,
+      "ivc": 0.39,
+      "aasi": 0.2691
+    }
+  },
+  {
+    "id": "HG02780",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2804,
+      "ivc": 0.3048,
+      "aasi": 0.4148
+    }
+  },
+  {
+    "id": "HG03018",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2918,
+      "ivc": 0.3203,
+      "aasi": 0.3879
+    }
+  },
+  {
+    "id": "HG03022",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.286,
+      "ivc": 0.351,
+      "aasi": 0.363
+    }
+  },
+  {
+    "id": "HG03629",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3932,
+      "ivc": 0.4133,
+      "aasi": 0.1934
+    }
+  },
+  {
+    "id": "HG03631",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3931,
+      "ivc": 0.348,
+      "aasi": 0.2589
+    }
+  },
+  {
+    "id": "HG03660",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.3012,
+      "ivc": 0.2878,
+      "aasi": 0.411
+    }
+  },
+  {
+    "id": "HG03663",
+    "population": "PJL",
+    "region": "Punjab",
+    "globalAncestry": {
+      "steppe": 0.2455,
+      "ivc": 0.31,
+      "aasi": 0.4445
+    }
+  },
+  {
+    "id": "HG04158",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2142,
+      "ivc": 0.1745,
+      "aasi": 0.6114
+    }
+  },
+  {
+    "id": "HG04185",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1571,
+      "ivc": 0.3744,
+      "aasi": 0.4685
+    }
+  },
+  {
+    "id": "HG04131",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2482,
+      "ivc": 0.1472,
+      "aasi": 0.6046
+    }
+  },
+  {
+    "id": "HG04134",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.246,
+      "ivc": 0.1944,
+      "aasi": 0.5595
+    }
+  },
+  {
+    "id": "HG04140",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2077,
+      "ivc": 0.1274,
+      "aasi": 0.665
+    }
+  },
+  {
+    "id": "HG04141",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2316,
+      "ivc": 0.1519,
+      "aasi": 0.6166
+    }
+  },
+  {
+    "id": "HG04173",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2106,
+      "ivc": 0.2007,
+      "aasi": 0.5887
+    }
+  },
+  {
+    "id": "HG04182",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2237,
+      "ivc": 0.161,
+      "aasi": 0.6153
+    }
+  },
+  {
+    "id": "HG04183",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1958,
+      "ivc": 0.1985,
+      "aasi": 0.6057
+    }
+  },
+  {
+    "id": "HG03821",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2583,
+      "ivc": 0.159,
+      "aasi": 0.5827
+    }
+  },
+  {
+    "id": "HG03922",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2194,
+      "ivc": 0.1659,
+      "aasi": 0.6147
+    }
+  },
+  {
+    "id": "HG04180",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2258,
+      "ivc": 0.2142,
+      "aasi": 0.56
+    }
+  },
+  {
+    "id": "HG03600",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1555,
+      "ivc": 0.3725,
+      "aasi": 0.472
+    }
+  },
+  {
+    "id": "HG03603",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1927,
+      "ivc": 0.2004,
+      "aasi": 0.6069
+    }
+  },
+  {
+    "id": "HG03604",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.0679,
+      "ivc": 0.3765,
+      "aasi": 0.5555
+    }
+  },
+  {
+    "id": "HG03611",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1659,
+      "ivc": 0.2365,
+      "aasi": 0.5976
+    }
+  },
+  {
+    "id": "HG03917",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2376,
+      "ivc": 0.1733,
+      "aasi": 0.5891
+    }
+  },
+  {
+    "id": "HG03920",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2317,
+      "ivc": 0.2064,
+      "aasi": 0.562
+    }
+  },
+  {
+    "id": "HG04144",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1497,
+      "ivc": 0.391,
+      "aasi": 0.4593
+    }
+  },
+  {
+    "id": "HG04152",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1925,
+      "ivc": 0.2022,
+      "aasi": 0.6053
+    }
+  },
+  {
+    "id": "HG04153",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.223,
+      "ivc": 0.189,
+      "aasi": 0.588
+    }
+  },
+  {
+    "id": "HG04161",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.219,
+      "ivc": 0.1355,
+      "aasi": 0.6456
+    }
+  },
+  {
+    "id": "HG04162",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2162,
+      "ivc": 0.1215,
+      "aasi": 0.6623
+    }
+  },
+  {
+    "id": "HG04164",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.215,
+      "ivc": 0.2525,
+      "aasi": 0.5325
+    }
+  },
+  {
+    "id": "HG04171",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.1747,
+      "ivc": 0.2496,
+      "aasi": 0.5757
+    }
+  },
+  {
+    "id": "HG04176",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2733,
+      "ivc": 0.1489,
+      "aasi": 0.5778
+    }
+  },
+  {
+    "id": "HG04177",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.207,
+      "ivc": 0.1921,
+      "aasi": 0.6009
+    }
+  },
+  {
+    "id": "HG04188",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2152,
+      "ivc": 0.202,
+      "aasi": 0.5828
+    }
+  },
+  {
+    "id": "HG04189",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2326,
+      "ivc": 0.169,
+      "aasi": 0.5985
+    }
+  },
+  {
+    "id": "HG04194",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2133,
+      "ivc": 0.2639,
+      "aasi": 0.5228
+    }
+  },
+  {
+    "id": "HG04195",
+    "population": "BEB",
+    "region": "Bangladesh",
+    "globalAncestry": {
+      "steppe": 0.2164,
+      "ivc": 0.1863,
+      "aasi": 0.5972
+    }
+  },
+  {
+    "id": "HG03995",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1641,
+      "ivc": 0.3915,
+      "aasi": 0.4444
+    }
+  },
+  {
+    "id": "HG03951",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1618,
+      "ivc": 0.4272,
+      "aasi": 0.411
+    }
+  },
+  {
+    "id": "HG03857",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1743,
+      "ivc": 0.3707,
+      "aasi": 0.455
+    }
+  },
+  {
+    "id": "HG03854",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1799,
+      "ivc": 0.4163,
+      "aasi": 0.4038
+    }
+  },
+  {
+    "id": "HG04100",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1604,
+      "ivc": 0.378,
+      "aasi": 0.4616
+    }
+  },
+  {
+    "id": "HG04210",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1692,
+      "ivc": 0.3828,
+      "aasi": 0.4481
+    }
+  },
+  {
+    "id": "HG04075",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1993,
+      "ivc": 0.3685,
+      "aasi": 0.4322
+    }
+  },
+  {
+    "id": "HG04229",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1993,
+      "ivc": 0.3699,
+      "aasi": 0.4308
+    }
+  },
+  {
+    "id": "HG04227",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1416,
+      "ivc": 0.3418,
+      "aasi": 0.5166
+    }
+  },
+  {
+    "id": "HG03945",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.2055,
+      "ivc": 0.3934,
+      "aasi": 0.4011
+    }
+  },
+  {
+    "id": "HG03955",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.163,
+      "ivc": 0.4464,
+      "aasi": 0.3906
+    }
+  },
+  {
+    "id": "HG03990",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1409,
+      "ivc": 0.409,
+      "aasi": 0.4502
+    }
+  },
+  {
+    "id": "HG03991",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1763,
+      "ivc": 0.4296,
+      "aasi": 0.394
+    }
+  },
+  {
+    "id": "HG03985",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1465,
+      "ivc": 0.3839,
+      "aasi": 0.4696
+    }
+  },
+  {
+    "id": "HG03989",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1391,
+      "ivc": 0.4482,
+      "aasi": 0.4126
+    }
+  },
+  {
+    "id": "HG03998",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1432,
+      "ivc": 0.443,
+      "aasi": 0.4138
+    }
+  },
+  {
+    "id": "HG04003",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.3141,
+      "ivc": 0.3861,
+      "aasi": 0.2998
+    }
+  },
+  {
+    "id": "HG04038",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1674,
+      "ivc": 0.4186,
+      "aasi": 0.414
+    }
+  },
+  {
+    "id": "HG04039",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1532,
+      "ivc": 0.4155,
+      "aasi": 0.4313
+    }
+  },
+  {
+    "id": "HG04047",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1555,
+      "ivc": 0.4225,
+      "aasi": 0.422
+    }
+  },
+  {
+    "id": "HG04107",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1381,
+      "ivc": 0.4491,
+      "aasi": 0.4128
+    }
+  },
+  {
+    "id": "HG04106",
+    "population": "STU",
+    "region": "Tamil Nadu",
+    "globalAncestry": {
+      "steppe": 0.1834,
+      "ivc": 0.4111,
+      "aasi": 0.4054
+    }
+  },
+  {
+    "id": "HG03774",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1909,
+      "ivc": 0.4205,
+      "aasi": 0.3886
+    }
+  },
+  {
+    "id": "HG04001",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1674,
+      "ivc": 0.3752,
+      "aasi": 0.4574
+    }
+  },
+  {
+    "id": "HG03866",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.165,
+      "ivc": 0.4408,
+      "aasi": 0.3942
+    }
+  },
+  {
+    "id": "HG03969",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1768,
+      "ivc": 0.4582,
+      "aasi": 0.365
+    }
+  },
+  {
+    "id": "HG04023",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1166,
+      "ivc": 0.4092,
+      "aasi": 0.4742
+    }
+  },
+  {
+    "id": "HG04060",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.3,
+      "ivc": 0.382,
+      "aasi": 0.318
+    }
+  },
+  {
+    "id": "HG04090",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2247,
+      "ivc": 0.3797,
+      "aasi": 0.3956
+    }
+  },
+  {
+    "id": "HG04056",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.143,
+      "ivc": 0.3873,
+      "aasi": 0.4696
+    }
+  },
+  {
+    "id": "HG04054",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1293,
+      "ivc": 0.3953,
+      "aasi": 0.4754
+    }
+  },
+  {
+    "id": "HG04061",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1003,
+      "ivc": 0.3917,
+      "aasi": 0.508
+    }
+  },
+  {
+    "id": "HG04062",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1001,
+      "ivc": 0.3909,
+      "aasi": 0.509
+    }
+  },
+  {
+    "id": "HG04059",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2032,
+      "ivc": 0.3883,
+      "aasi": 0.4085
+    }
+  },
+  {
+    "id": "HG04076",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2057,
+      "ivc": 0.3894,
+      "aasi": 0.4049
+    }
+  },
+  {
+    "id": "HG04080",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2686,
+      "ivc": 0.4007,
+      "aasi": 0.3307
+    }
+  },
+  {
+    "id": "HG04094",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1716,
+      "ivc": 0.3854,
+      "aasi": 0.443
+    }
+  },
+  {
+    "id": "HG04096",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1523,
+      "ivc": 0.3844,
+      "aasi": 0.4633
+    }
+  },
+  {
+    "id": "HG04098",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1956,
+      "ivc": 0.3994,
+      "aasi": 0.405
+    }
+  },
+  {
+    "id": "HG03778",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2319,
+      "ivc": 0.3267,
+      "aasi": 0.4414
+    }
+  },
+  {
+    "id": "HG04209",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1309,
+      "ivc": 0.4467,
+      "aasi": 0.4224
+    }
+  },
+  {
+    "id": "HG04198",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1918,
+      "ivc": 0.4402,
+      "aasi": 0.3679
+    }
+  },
+  {
+    "id": "HG04200",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1988,
+      "ivc": 0.431,
+      "aasi": 0.3702
+    }
+  },
+  {
+    "id": "HG04206",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.168,
+      "ivc": 0.4797,
+      "aasi": 0.3523
+    }
+  },
+  {
+    "id": "HG04211",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1696,
+      "ivc": 0.4559,
+      "aasi": 0.3745
+    }
+  },
+  {
+    "id": "HG04212",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.179,
+      "ivc": 0.4728,
+      "aasi": 0.3483
+    }
+  },
+  {
+    "id": "HG04222",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1526,
+      "ivc": 0.4319,
+      "aasi": 0.4155
+    }
+  },
+  {
+    "id": "HG04214",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1865,
+      "ivc": 0.4546,
+      "aasi": 0.3589
+    }
+  },
+  {
+    "id": "HG04216",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1814,
+      "ivc": 0.4188,
+      "aasi": 0.3998
+    }
+  },
+  {
+    "id": "HG04239",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1375,
+      "ivc": 0.4421,
+      "aasi": 0.4204
+    }
+  },
+  {
+    "id": "HG04219",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1721,
+      "ivc": 0.4455,
+      "aasi": 0.3824
+    }
+  },
+  {
+    "id": "HG04225",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1983,
+      "ivc": 0.4505,
+      "aasi": 0.3513
+    }
+  },
+  {
+    "id": "HG04235",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1903,
+      "ivc": 0.4103,
+      "aasi": 0.3994
+    }
+  },
+  {
+    "id": "HG04238",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1785,
+      "ivc": 0.3836,
+      "aasi": 0.4379
+    }
+  },
+  {
+    "id": "HG03875",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2683,
+      "ivc": 0.4422,
+      "aasi": 0.2896
+    }
+  },
+  {
+    "id": "HG03965",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1472,
+      "ivc": 0.3523,
+      "aasi": 0.5005
+    }
+  },
+  {
+    "id": "HG04070",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.2197,
+      "ivc": 0.3664,
+      "aasi": 0.414
+    }
+  },
+  {
+    "id": "HG03868",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.201,
+      "ivc": 0.4365,
+      "aasi": 0.3625
+    }
+  },
+  {
+    "id": "HG03871",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1661,
+      "ivc": 0.4578,
+      "aasi": 0.3761
+    }
+  },
+  {
+    "id": "HG03967",
+    "population": "ITU",
+    "region": "Telangana",
+    "globalAncestry": {
+      "steppe": 0.1859,
+      "ivc": 0.4406,
+      "aasi": 0.3735
+    }
+  }
+]

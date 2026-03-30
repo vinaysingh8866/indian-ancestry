@@ -1,0 +1,17 @@
+[package]
+name = "ancestry-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ancestry-core = { path = "../ancestry-core" }
+ancestry-pipeline = { path = "../ancestry-pipeline" }
+axum = { version = "0.8", features = ["ws"] }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+tower-http = { version = "0.6", features = ["cors", "fs"] }
+uuid = { version = "1", features = ["v4", "serde"] }

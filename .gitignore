@@ -1,0 +1,36 @@
+# Rust
+target/
+Cargo.lock
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Data (large genomic files — download with scripts/download_data.sh)
+data/
+results/
+
+# Precomputed reference data (111MB — generate with scripts/precompute_reference.py)
+python/sidecar/data/*.npz
+python/sidecar/data/*.pkl
+api/consumer/_ref/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Docker
+docker/.env
+
+# Vercel
+.vercel

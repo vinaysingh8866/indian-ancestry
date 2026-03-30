@@ -1,0 +1,16 @@
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "3001:3001"
+      - "8001:8001"
+    volumes:
+      - ../data:/app/data
+      - ../results:/app/results
+    environment:
+      - RUST_LOG=info
+      - DATA_DIR=/app/data
+      - RESULTS_DIR=/app/results
+      - SIDECAR_URL=http://localhost:8001

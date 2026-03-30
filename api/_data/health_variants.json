@@ -1,0 +1,1158 @@
+{
+  "version": "1.0.0",
+  "disclaimer": "For educational and research purposes only. Not medical advice. Genetic risk estimates are based on population-level studies and may not reflect individual risk. Always consult a qualified healthcare professional for medical decisions.",
+  "categories": [
+    {
+      "id": "cardiovascular",
+      "name": "Cardiovascular Health",
+      "description": "Variants associated with heart disease, blood pressure, cholesterol levels, and related cardiovascular conditions. South Asians have a 2-4x higher risk of coronary artery disease compared to Europeans."
+    },
+    {
+      "id": "diabetes",
+      "name": "Type 2 Diabetes & Metabolism",
+      "description": "Variants linked to type 2 diabetes, insulin resistance, obesity, and metabolic syndrome. South Asians develop T2D at lower BMI thresholds and younger ages than other populations."
+    },
+    {
+      "id": "pharmacogenomics",
+      "name": "Drug Metabolism (Pharmacogenomics)",
+      "description": "Variants in cytochrome P450 and other drug-metabolizing enzymes that affect how medications are processed. Allele frequencies differ substantially across populations, affecting drug dosing recommendations."
+    },
+    {
+      "id": "pigmentation",
+      "name": "Pigmentation & Dietary Adaptation",
+      "description": "Variants that are informative for ancestry and reflect historical adaptation to diet, climate, and UV exposure. These are among the strongest signals of natural selection in humans."
+    },
+    {
+      "id": "immunity",
+      "name": "Immune System & Autoimmunity",
+      "description": "Variants affecting immune function, susceptibility to infectious disease, and risk for autoimmune conditions. Many of these variants show signatures of balancing selection driven by pathogen exposure."
+    },
+    {
+      "id": "south_asian",
+      "name": "South Asian Enriched Conditions",
+      "description": "Variants with higher frequency or larger effect sizes in South Asian populations, often related to the metabolic syndrome phenotype that is disproportionately prevalent in this group."
+    }
+  ],
+  "variants": [
+    {
+      "rsid": "rs1801133",
+      "gene": "MTHFR",
+      "chromosome": "1",
+      "position": 11856378,
+      "category": "cardiovascular",
+      "condition": "Hyperhomocysteinemia / Cardiovascular disease risk",
+      "risk_allele": "A",
+      "protective_allele": "G",
+      "effect_size_or": 1.15,
+      "significance": "moderate",
+      "description": "The MTHFR C677T variant (Ala222Val) reduces enzyme activity by ~35% per allele, leading to elevated homocysteine levels. Homozygous TT individuals have ~70% reduced enzyme activity and higher cardiovascular risk, especially with low folate intake.",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "Normal MTHFR enzyme activity. Standard homocysteine metabolism. No special folate requirements beyond normal dietary intake."
+        },
+        "GA": {
+          "risk": "moderate",
+          "text": "One copy of the 677T variant. ~35% reduced MTHFR activity. Mildly elevated homocysteine possible. Adequate folate intake recommended."
+        },
+        "AA": {
+          "risk": "elevated",
+          "text": "Homozygous 677T. ~70% reduced MTHFR activity. Elevated homocysteine likely without adequate folate. Consider folate-rich diet or supplementation."
+        }
+      },
+      "references": ["PMID:16250003", "PMID:22286218", "PMID:26916744"]
+    },
+    {
+      "rsid": "rs1799983",
+      "gene": "NOS3",
+      "chromosome": "7",
+      "position": 150696111,
+      "category": "cardiovascular",
+      "condition": "Endothelial dysfunction / Hypertension / Cardiovascular disease",
+      "risk_allele": "T",
+      "protective_allele": "G",
+      "effect_size_or": 1.31,
+      "significance": "moderate",
+      "description": "The NOS3 Glu298Asp polymorphism (G894T) reduces endothelial nitric oxide synthase activity, impairing vasodilation. The T allele is associated with hypertension and coronary artery disease, with particularly strong effects reported in South Asian populations.",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "Normal NOS3 activity. Adequate endothelial nitric oxide production supporting healthy vascular function."
+        },
+        "GT": {
+          "risk": "moderate",
+          "text": "One risk allele. Mildly reduced nitric oxide bioavailability. ~1.3x increased risk for hypertension and coronary artery disease."
+        },
+        "TT": {
+          "risk": "elevated",
+          "text": "Two risk alleles. Significantly reduced nitric oxide production. ~1.7x increased risk for coronary artery disease. Blood pressure monitoring advisable."
+        }
+      },
+      "references": ["PMID:9462007", "PMID:18379722", "PMID:24861553"]
+    },
+    {
+      "rsid": "rs662",
+      "gene": "PON1",
+      "chromosome": "7",
+      "position": 94937446,
+      "category": "cardiovascular",
+      "condition": "Cardiovascular oxidative stress / Organophosphate susceptibility",
+      "risk_allele": "A",
+      "protective_allele": "G",
+      "effect_size_or": 1.12,
+      "significance": "moderate",
+      "description": "PON1 Q192R affects paraoxonase enzyme activity, which protects LDL from oxidation. The R allele (G) has higher paraoxonase activity but lower lactonase activity. The Q allele (A) is associated with increased susceptibility to coronary artery disease and organophosphate toxicity.",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "PON1 192RR genotype. Higher paraoxonase activity. Better organophosphate detoxification. Modest cardiovascular protection."
+        },
+        "GA": {
+          "risk": "low",
+          "text": "PON1 192QR genotype. Intermediate enzyme activity. Modest effect on cardiovascular oxidative stress."
+        },
+        "AA": {
+          "risk": "moderate",
+          "text": "PON1 192QQ genotype. Lower paraoxonase activity. Reduced LDL oxidation protection. ~1.12x increased CVD risk in some populations."
+        }
+      },
+      "references": ["PMID:9603939", "PMID:20031579", "PMID:16391515"]
+    },
+    {
+      "rsid": "rs1800795",
+      "gene": "IL6",
+      "chromosome": "7",
+      "position": 22766645,
+      "category": "cardiovascular",
+      "condition": "Chronic inflammation / Cardiovascular disease",
+      "risk_allele": "G",
+      "protective_allele": "C",
+      "effect_size_or": 1.12,
+      "significance": "moderate",
+      "description": "The IL-6 -174G/C promoter polymorphism influences interleukin-6 expression. The G allele is associated with higher IL-6 levels and chronic low-grade inflammation, a key driver of atherosclerosis and cardiovascular events.",
+      "interpretation": {
+        "GG": {
+          "risk": "moderate",
+          "text": "Higher IL-6 expression. Increased baseline inflammatory tone. Associated with ~1.12x higher cardiovascular risk and elevated CRP levels."
+        },
+        "GC": {
+          "risk": "low",
+          "text": "Intermediate IL-6 expression. Modest inflammatory effect. Typical population risk for inflammation-driven cardiovascular disease."
+        },
+        "CC": {
+          "risk": "typical",
+          "text": "Lower IL-6 expression. Reduced inflammatory signaling. Relatively lower risk for inflammation-associated cardiovascular disease."
+        }
+      },
+      "references": ["PMID:11242109", "PMID:17903302", "PMID:22399527"]
+    },
+    {
+      "rsid": "rs3184504",
+      "gene": "SH2B3",
+      "chromosome": "12",
+      "position": 111884608,
+      "category": "cardiovascular",
+      "condition": "Coronary artery disease / Hypertension / Autoimmune conditions",
+      "risk_allele": "T",
+      "protective_allele": "C",
+      "effect_size_or": 1.13,
+      "significance": "moderate",
+      "description": "SH2B3 (LNK) R262W is a pleiotropic variant affecting hematopoiesis and immune signaling. The T allele increases risk for coronary artery disease and hypertension but may also influence susceptibility to autoimmune conditions such as celiac disease and type 1 diabetes.",
+      "interpretation": {
+        "CC": {
+          "risk": "typical",
+          "text": "No risk alleles. Standard SH2B3 signaling. Average population risk for CAD and autoimmune conditions."
+        },
+        "CT": {
+          "risk": "moderate",
+          "text": "One risk allele. ~1.13x increased risk for coronary artery disease. Mildly increased blood pressure tendency."
+        },
+        "TT": {
+          "risk": "elevated",
+          "text": "Two risk alleles. ~1.27x increased CAD risk. Also associated with elevated eosinophil counts and autoimmune susceptibility."
+        }
+      },
+      "references": ["PMID:21378990", "PMID:19820697", "PMID:22012257"]
+    },
+    {
+      "rsid": "rs10757274",
+      "gene": "CDKN2B-AS1",
+      "chromosome": "9",
+      "position": 22086055,
+      "category": "cardiovascular",
+      "condition": "Coronary artery disease (9p21.3 locus)",
+      "risk_allele": "G",
+      "protective_allele": "A",
+      "effect_size_or": 1.29,
+      "significance": "high",
+      "description": "Located in the 9p21.3 locus, the strongest and most replicated genetic signal for coronary artery disease. This region regulates CDKN2A/2B tumor suppressors and ANRIL lncRNA, influencing vascular smooth muscle cell proliferation and atherosclerotic plaque formation.",
+      "interpretation": {
+        "AA": {
+          "risk": "typical",
+          "text": "No risk alleles at 9p21.3. Average population risk for coronary artery disease from this locus."
+        },
+        "AG": {
+          "risk": "moderate",
+          "text": "One risk allele. ~1.29x increased risk for coronary artery disease. This locus acts independently of traditional risk factors."
+        },
+        "GG": {
+          "risk": "elevated",
+          "text": "Two risk alleles. ~1.58x increased risk for coronary artery disease. Effect is independent of cholesterol, blood pressure, and diabetes status."
+        }
+      },
+      "references": ["PMID:17478679", "PMID:17478681", "PMID:21378990"]
+    },
+    {
+      "rsid": "rs1333049",
+      "gene": "CDKN2B-AS1",
+      "chromosome": "9",
+      "position": 22115503,
+      "category": "cardiovascular",
+      "condition": "Myocardial infarction / Coronary artery disease (9p21.3)",
+      "risk_allele": "C",
+      "protective_allele": "G",
+      "effect_size_or": 1.36,
+      "significance": "high",
+      "description": "A lead variant at the 9p21.3 locus strongly associated with myocardial infarction across multiple ethnicities. The risk allele frequency is ~50% in South Asians. This variant is in linkage disequilibrium with rs10757274 and tags the same CAD risk haplotype.",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "No risk alleles. Average population risk for myocardial infarction from the 9p21.3 locus."
+        },
+        "GC": {
+          "risk": "moderate",
+          "text": "One risk allele. ~1.36x increased risk for myocardial infarction, independent of traditional cardiovascular risk factors."
+        },
+        "CC": {
+          "risk": "elevated",
+          "text": "Two risk alleles. ~1.64x increased MI risk. Particularly impactful in South Asians who carry higher baseline CAD risk."
+        }
+      },
+      "references": ["PMID:17554300", "PMID:19198609", "PMID:21239051"]
+    },
+    {
+      "rsid": "rs4665058",
+      "gene": "CETP",
+      "chromosome": "16",
+      "position": 56995236,
+      "category": "cardiovascular",
+      "condition": "HDL cholesterol levels / Cardiovascular risk",
+      "risk_allele": "A",
+      "protective_allele": "C",
+      "effect_size_or": 1.19,
+      "significance": "moderate",
+      "description": "CETP (cholesteryl ester transfer protein) mediates the exchange of cholesteryl esters between HDL and apoB-containing lipoproteins. Variants in CETP affect HDL-C levels and cardiovascular risk. The A allele is associated with lower HDL cholesterol and increased CAD risk.",
+      "interpretation": {
+        "CC": {
+          "risk": "typical",
+          "text": "Normal CETP activity. Standard HDL cholesterol levels. Average cardiovascular risk from this locus."
+        },
+        "CA": {
+          "risk": "moderate",
+          "text": "One risk allele. Modestly reduced HDL cholesterol. ~1.19x increased risk for coronary artery disease."
+        },
+        "AA": {
+          "risk": "elevated",
+          "text": "Two risk alleles. More pronounced reduction in HDL cholesterol. ~1.4x increased CAD risk. HDL monitoring recommended."
+        }
+      },
+      "references": ["PMID:18193043", "PMID:19074353", "PMID:23364394"]
+    },
+    {
+      "rsid": "rs11206510",
+      "gene": "PCSK9",
+      "chromosome": "1",
+      "position": 55496039,
+      "category": "cardiovascular",
+      "condition": "LDL cholesterol levels / Coronary artery disease",
+      "risk_allele": "T",
+      "protective_allele": "C",
+      "effect_size_or": 1.15,
+      "significance": "high",
+      "description": "PCSK9 regulates LDL receptor degradation and is a major therapeutic target for hypercholesterolemia. The T allele at rs11206510 is associated with higher LDL-C levels and increased coronary artery disease risk. PCSK9 inhibitors are now widely used in clinical practice.",
+      "interpretation": {
+        "CC": {
+          "risk": "typical",
+          "text": "Protective genotype. Lower PCSK9 activity associated with lower LDL-C and reduced CAD risk."
+        },
+        "CT": {
+          "risk": "moderate",
+          "text": "One risk allele. Modestly higher LDL cholesterol. ~1.15x increased CAD risk. Standard lipid management applies."
+        },
+        "TT": {
+          "risk": "elevated",
+          "text": "Two risk alleles. Higher PCSK9-mediated LDL receptor degradation. Elevated LDL-C. May benefit from intensive lipid management."
+        }
+      },
+      "references": ["PMID:19198612", "PMID:21378990", "PMID:20032323"]
+    },
+    {
+      "rsid": "rs10455872",
+      "gene": "LPA",
+      "chromosome": "6",
+      "position": 161010118,
+      "category": "cardiovascular",
+      "condition": "Elevated lipoprotein(a) / Cardiovascular disease / Aortic valve stenosis",
+      "risk_allele": "G",
+      "protective_allele": "A",
+      "effect_size_or": 1.70,
+      "significance": "high",
+      "description": "This LPA variant is one of the strongest genetic determinants of lipoprotein(a) levels, a causal and independent risk factor for atherosclerotic CVD and aortic valve stenosis. South Asians have among the highest Lp(a) levels globally, contributing to their elevated CVD burden.",
+      "interpretation": {
+        "AA": {
+          "risk": "typical",
+          "text": "No risk alleles. Lp(a) levels likely in normal range from this locus. Standard cardiovascular risk from Lp(a)."
+        },
+        "AG": {
+          "risk": "elevated",
+          "text": "One risk allele. Substantially elevated Lp(a) levels likely. ~1.70x increased risk for coronary artery disease. Lp(a) testing recommended."
+        },
+        "GG": {
+          "risk": "high",
+          "text": "Two risk alleles. Very high Lp(a) levels expected. ~2.9x increased CAD risk and elevated aortic stenosis risk. Lp(a)-lowering therapies may be considered."
+        }
+      },
+      "references": ["PMID:19060911", "PMID:22672568", "PMID:29212778"]
+    },
+    {
+      "rsid": "rs7903146",
+      "gene": "TCF7L2",
+      "chromosome": "10",
+      "position": 114758349,
+      "category": "diabetes",
+      "condition": "Type 2 Diabetes",
+      "risk_allele": "T",
+      "protective_allele": "C",
+      "effect_size_or": 1.40,
+      "significance": "high",
+      "description": "The strongest and most consistently replicated common genetic risk factor for type 2 diabetes. TCF7L2 encodes a transcription factor in the Wnt signaling pathway critical for pancreatic beta-cell function and insulin secretion. The T allele frequency is ~30% in South Asians.",
+      "interpretation": {
+        "CC": {
+          "risk": "typical",
+          "text": "No risk alleles. Average population risk for type 2 diabetes from this locus."
+        },
+        "CT": {
+          "risk": "moderate",
+          "text": "One risk allele. ~1.4x increased risk for type 2 diabetes. Impaired incretin-mediated insulin secretion possible."
+        },
+        "TT": {
+          "risk": "elevated",
+          "text": "Two risk alleles. ~1.9x increased risk for type 2 diabetes. Significantly impaired beta-cell function. Lifestyle intervention strongly recommended."
+        }
+      },
+      "references": ["PMID:16415884", "PMID:17463246", "PMID:22399527"]
+    },
+    {
+      "rsid": "rs12255372",
+      "gene": "TCF7L2",
+      "chromosome": "10",
+      "position": 114808902,
+      "category": "diabetes",
+      "condition": "Type 2 Diabetes",
+      "risk_allele": "T",
+      "protective_allele": "G",
+      "effect_size_or": 1.36,
+      "significance": "high",
+      "description": "A second independent signal at the TCF7L2 locus associated with type 2 diabetes. In partial linkage disequilibrium with rs7903146. The T allele impairs beta-cell function and glucose-stimulated insulin secretion through altered TCF7L2 splicing and expression.",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "No risk alleles. Normal TCF7L2 function at this position. Average T2D risk from this locus."
+        },
+        "GT": {
+          "risk": "moderate",
+          "text": "One risk allele. ~1.36x increased T2D risk. Reduced insulin secretory response to glucose stimulation."
+        },
+        "TT": {
+          "risk": "elevated",
+          "text": "Two risk alleles. ~1.85x increased T2D risk. Substantial impairment in beta-cell function. Fasting glucose monitoring advised."
+        }
+      },
+      "references": ["PMID:16415884", "PMID:17463246", "PMID:17463249"]
+    },
+    {
+      "rsid": "rs1801282",
+      "gene": "PPARG",
+      "chromosome": "3",
+      "position": 12393125,
+      "category": "diabetes",
+      "condition": "Type 2 Diabetes / Insulin sensitivity",
+      "risk_allele": "C",
+      "protective_allele": "G",
+      "effect_size_or": 1.14,
+      "significance": "moderate",
+      "description": "The PPARG Pro12Ala polymorphism affects a master regulator of adipogenesis and insulin sensitivity. The common Pro allele (C) modestly increases T2D risk, while the Ala allele (G) is protective. PPARG is the target of thiazolidinedione drugs used to treat T2D.",
+      "interpretation": {
+        "CC": {
+          "risk": "moderate",
+          "text": "Pro/Pro genotype (most common). ~1.14x increased T2D risk relative to carriers of the Ala allele. Standard metabolic risk."
+        },
+        "CG": {
+          "risk": "typical",
+          "text": "Pro/Ala genotype. The Ala allele confers modest protection against T2D through improved insulin sensitivity."
+        },
+        "GG": {
+          "risk": "typical",
+          "text": "Ala/Ala genotype (rare, ~2% frequency). Protective for T2D. Enhanced insulin sensitivity, though lower adipocyte differentiation capacity."
+        }
+      },
+      "references": ["PMID:10857967", "PMID:17463249", "PMID:22399527"]
+    },
+    {
+      "rsid": "rs5219",
+      "gene": "KCNJ11",
+      "chromosome": "11",
+      "position": 17409572,
+      "category": "diabetes",
+      "condition": "Type 2 Diabetes / Beta-cell dysfunction",
+      "risk_allele": "T",
+      "protective_allele": "C",
+      "effect_size_or": 1.14,
+      "significance": "moderate",
+      "description": "KCNJ11 encodes the Kir6.2 subunit of the pancreatic beta-cell ATP-sensitive potassium channel. The E23K variant (rs5219) affects insulin secretion by altering channel sensitivity to ATP. The K allele (T) increases T2D risk and is common across populations.",
+      "interpretation": {
+        "CC": {
+          "risk": "typical",
+          "text": "E/E genotype. Normal KATP channel function. Standard insulin secretion dynamics."
+        },
+        "CT": {
+          "risk": "moderate",
+          "text": "E/K genotype. ~1.14x increased T2D risk. Mildly reduced ATP sensitivity of the KATP channel."
+        },
+        "TT": {
+          "risk": "moderate",
+          "text": "K/K genotype. ~1.30x increased T2D risk. Reduced beta-cell insulin secretion. Sulfonylurea drugs target this channel directly."
+        }
+      },
+      "references": ["PMID:12829785", "PMID:17463249", "PMID:22399527"]
+    },
+    {
+      "rsid": "rs4402960",
+      "gene": "IGF2BP2",
+      "chromosome": "3",
+      "position": 185511687,
+      "category": "diabetes",
+      "condition": "Type 2 Diabetes",
+      "risk_allele": "T",
+      "protective_allele": "G",
+      "effect_size_or": 1.17,
+      "significance": "moderate",
+      "description": "IGF2BP2 (insulin-like growth factor 2 mRNA-binding protein 2) regulates IGF2 translation and pancreatic development. The T allele is consistently associated with increased T2D risk across multiple ethnic groups, including strong replication in South Asian populations.",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "No risk alleles. Standard IGF2BP2 function. Average T2D risk from this locus."
+        },
+        "GT": {
+          "risk": "moderate",
+          "text": "One risk allele. ~1.17x increased T2D risk. Mildly altered IGF2 mRNA regulation."
+        },
+        "TT": {
+          "risk": "elevated",
+          "text": "Two risk alleles. ~1.37x increased T2D risk. Impaired pancreatic beta-cell development and function."
+        }
+      },
+      "references": ["PMID:17463249", "PMID:17554300", "PMID:22399527"]
+    },
+    {
+      "rsid": "rs1799884",
+      "gene": "GCK",
+      "chromosome": "7",
+      "position": 44184184,
+      "category": "diabetes",
+      "condition": "Fasting glucose levels / Type 2 Diabetes",
+      "risk_allele": "T",
+      "protective_allele": "C",
+      "effect_size_or": 1.06,
+      "significance": "low",
+      "description": "GCK (glucokinase) is the glucose sensor of the pancreatic beta cell. The -30G/A promoter variant affects GCK expression and fasting glucose levels. Each T allele raises fasting glucose by ~0.06 mmol/L. Rare GCK mutations cause MODY2 (maturity-onset diabetes of the young).",
+      "interpretation": {
+        "CC": {
+          "risk": "typical",
+          "text": "Normal GCK promoter activity. Standard fasting glucose regulation. Average T2D risk."
+        },
+        "CT": {
+          "risk": "low",
+          "text": "One risk allele. ~0.06 mmol/L higher fasting glucose. Mildly reduced beta-cell glucose sensitivity. ~1.06x T2D risk."
+        },
+        "TT": {
+          "risk": "moderate",
+          "text": "Two risk alleles. ~0.12 mmol/L higher fasting glucose. Reduced GCK expression in beta cells. Monitor fasting glucose."
+        }
+      },
+      "references": ["PMID:18372903", "PMID:22399527", "PMID:20081858"]
+    },
+    {
+      "rsid": "rs13266634",
+      "gene": "SLC30A8",
+      "chromosome": "8",
+      "position": 118184783,
+      "category": "diabetes",
+      "condition": "Type 2 Diabetes / Zinc transport in beta cells",
+      "risk_allele": "C",
+      "protective_allele": "T",
+      "effect_size_or": 1.12,
+      "significance": "moderate",
+      "description": "SLC30A8 encodes the zinc transporter ZnT8, critical for insulin crystallization and storage in pancreatic beta-cell granules. The R325W variant affects zinc transport efficiency. Paradoxically, rare loss-of-function variants in this gene are protective against T2D.",
+      "interpretation": {
+        "CC": {
+          "risk": "moderate",
+          "text": "R/R genotype (Arg/Arg). ~1.12x increased T2D risk. Standard ZnT8 zinc transport activity."
+        },
+        "CT": {
+          "risk": "low",
+          "text": "R/W genotype. Intermediate effect. Slightly reduced zinc transport capacity in beta-cell granules."
+        },
+        "TT": {
+          "risk": "typical",
+          "text": "W/W genotype. Protective for T2D. Altered zinc transport may paradoxically improve beta-cell stress response."
+        }
+      },
+      "references": ["PMID:17463249", "PMID:17463248", "PMID:24584071"]
+    },
+    {
+      "rsid": "rs9939609",
+      "gene": "FTO",
+      "chromosome": "16",
+      "position": 53820527,
+      "category": "diabetes",
+      "condition": "Obesity / Type 2 Diabetes",
+      "risk_allele": "A",
+      "protective_allele": "T",
+      "effect_size_or": 1.15,
+      "significance": "high",
+      "description": "FTO was the first obesity gene identified by GWAS. Each A allele increases BMI by ~0.39 kg/m2 and body weight by ~0.9 kg. FTO intronic variants alter IRX3/IRX5 expression in adipocytes, shifting the balance from energy-burning beige fat to energy-storing white fat.",
+      "interpretation": {
+        "TT": {
+          "risk": "typical",
+          "text": "No risk alleles. Average genetic predisposition to obesity. Standard BMI trajectory."
+        },
+        "TA": {
+          "risk": "moderate",
+          "text": "One risk allele. ~1.3 kg higher body weight. ~1.15x increased T2D risk. Lifestyle factors can substantially mitigate this effect."
+        },
+        "AA": {
+          "risk": "elevated",
+          "text": "Two risk alleles. ~3 kg higher body weight and ~1.67x increased obesity risk. ~1.3x T2D risk. Physical activity significantly attenuates the FTO effect."
+        }
+      },
+      "references": ["PMID:17434869", "PMID:17554300", "PMID:26287746"]
+    },
+    {
+      "rsid": "rs4244285",
+      "gene": "CYP2C19",
+      "chromosome": "10",
+      "position": 96541616,
+      "category": "pharmacogenomics",
+      "condition": "Clopidogrel / PPI metabolism (CYP2C19*2)",
+      "risk_allele": "A",
+      "protective_allele": "G",
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "CYP2C19*2 is the most common loss-of-function allele, creating a splicing defect that abolishes enzyme activity. Carriers are poor metabolizers of clopidogrel (Plavix), resulting in reduced antiplatelet effect and higher cardiovascular event rates. Frequency is ~35% in South Asians.",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "CYP2C19 *1/*1 (extensive metabolizer). Normal clopidogrel activation. Standard drug efficacy expected."
+        },
+        "GA": {
+          "risk": "moderate",
+          "text": "CYP2C19 *1/*2 (intermediate metabolizer). Reduced clopidogrel activation. Consider alternative antiplatelet therapy (e.g., prasugrel, ticagrelor)."
+        },
+        "AA": {
+          "risk": "elevated",
+          "text": "CYP2C19 *2/*2 (poor metabolizer). Severely impaired clopidogrel activation. High risk of treatment failure. Alternative antiplatelet therapy strongly recommended."
+        }
+      },
+      "references": ["PMID:19809484", "PMID:20833655", "PMID:23698643"]
+    },
+    {
+      "rsid": "rs4986893",
+      "gene": "CYP2C19",
+      "chromosome": "10",
+      "position": 96540410,
+      "category": "pharmacogenomics",
+      "condition": "Drug metabolism (CYP2C19*3)",
+      "risk_allele": "A",
+      "protective_allele": "G",
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "CYP2C19*3 introduces a premature stop codon (W212X), completely abolishing enzyme activity. More common in East and South Asian populations (~2-9%) than in Europeans (<1%). Affects metabolism of clopidogrel, proton pump inhibitors, antidepressants, and antifungals.",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "No *3 alleles. Normal CYP2C19 activity from this locus. Standard drug metabolism (check *2 status also)."
+        },
+        "GA": {
+          "risk": "moderate",
+          "text": "One *3 allele. Reduced CYP2C19 activity. Carrier of a non-functional allele. Combined with *2 status determines overall metabolizer phenotype."
+        },
+        "AA": {
+          "risk": "elevated",
+          "text": "CYP2C19 *3/*3 (poor metabolizer). No functional CYP2C19 enzyme. Significantly impaired metabolism of multiple drug classes."
+        }
+      },
+      "references": ["PMID:20833655", "PMID:23698643", "PMID:25350695"]
+    },
+    {
+      "rsid": "rs1065852",
+      "gene": "CYP2D6",
+      "chromosome": "22",
+      "position": 42526694,
+      "category": "pharmacogenomics",
+      "condition": "Codeine / Tamoxifen / Antidepressant metabolism",
+      "risk_allele": "A",
+      "protective_allele": "G",
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "CYP2D6 P34S (rs1065852) is found on multiple reduced-function CYP2D6 haplotypes including *10, the most common reduced-function allele in Asian populations (~40-50% frequency). Affects activation of codeine to morphine and tamoxifen to endoxifen.",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "Normal CYP2D6 function at this position. Standard metabolism of codeine, tamoxifen, and many antidepressants."
+        },
+        "GA": {
+          "risk": "moderate",
+          "text": "One reduced-function allele. Intermediate metabolizer likely. Reduced codeine-to-morphine conversion. May need dose adjustment for CYP2D6 substrates."
+        },
+        "AA": {
+          "risk": "elevated",
+          "text": "Two reduced-function alleles. Poor or intermediate metabolizer. Significantly reduced CYP2D6 activity. Codeine may be ineffective; tamoxifen activation impaired."
+        }
+      },
+      "references": ["PMID:15625333", "PMID:23486447", "PMID:24458010"]
+    },
+    {
+      "rsid": "rs3892097",
+      "gene": "CYP2D6",
+      "chromosome": "22",
+      "position": 42524947,
+      "category": "pharmacogenomics",
+      "condition": "Drug metabolism (CYP2D6*4)",
+      "risk_allele": "A",
+      "protective_allele": "G",
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "CYP2D6*4 is the most common non-functional allele in Europeans (~20% frequency) but less common in South Asians (~5-7%). A splicing defect produces no functional enzyme. Affects metabolism of ~25% of all drugs including beta-blockers, antidepressants, and opioids.",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "No *4 alleles. Normal CYP2D6 activity from this locus. Standard drug metabolism expected."
+        },
+        "GA": {
+          "risk": "moderate",
+          "text": "One *4 allele (carrier). Intermediate metabolizer if combined with a functional allele. May have altered drug response for CYP2D6 substrates."
+        },
+        "AA": {
+          "risk": "elevated",
+          "text": "CYP2D6 *4/*4 (poor metabolizer). No CYP2D6 activity. Elevated plasma levels of many drugs. Codeine ineffective. Avoid CYP2D6-dependent prodrugs."
+        }
+      },
+      "references": ["PMID:15625333", "PMID:23486447", "PMID:24458010"]
+    },
+    {
+      "rsid": "rs1799853",
+      "gene": "CYP2C9",
+      "chromosome": "10",
+      "position": 96702047,
+      "category": "pharmacogenomics",
+      "condition": "Warfarin sensitivity (CYP2C9*2)",
+      "risk_allele": "T",
+      "protective_allele": "C",
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "CYP2C9*2 (R144C) reduces warfarin metabolism by ~30-40%. Carriers require lower warfarin doses to achieve therapeutic INR. The *2 allele is found at ~3-5% frequency in South Asians. CYP2C9 genotyping is recommended by FDA labeling for warfarin dosing.",
+      "interpretation": {
+        "CC": {
+          "risk": "typical",
+          "text": "CYP2C9 *1/*1 at this position. Normal warfarin metabolism. Standard initial dosing appropriate."
+        },
+        "CT": {
+          "risk": "moderate",
+          "text": "CYP2C9 *1/*2. ~30% reduced warfarin metabolism. Lower initial dose recommended (~20% dose reduction). Increased bleeding risk at standard doses."
+        },
+        "TT": {
+          "risk": "elevated",
+          "text": "CYP2C9 *2/*2. Substantially reduced warfarin clearance. Significantly lower doses needed. High bleeding risk at standard doses. Pharmacogenomic dosing essential."
+        }
+      },
+      "references": ["PMID:15164072", "PMID:19228618", "PMID:28198005"]
+    },
+    {
+      "rsid": "rs1057910",
+      "gene": "CYP2C9",
+      "chromosome": "10",
+      "position": 96741053,
+      "category": "pharmacogenomics",
+      "condition": "Warfarin / NSAID metabolism (CYP2C9*3)",
+      "risk_allele": "C",
+      "protective_allele": "A",
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "CYP2C9*3 (I359L) reduces enzyme activity by ~80-90%, more severely than *2. Particularly important for warfarin dosing: *3 carriers need ~35-45% dose reduction. Also affects metabolism of phenytoin, losartan, and NSAIDs. Frequency in South Asians is ~8-12%.",
+      "interpretation": {
+        "AA": {
+          "risk": "typical",
+          "text": "No *3 allele. Normal CYP2C9 activity at this position. Standard warfarin dosing from this locus."
+        },
+        "AC": {
+          "risk": "elevated",
+          "text": "One *3 allele. ~80% reduced CYP2C9 activity. Significantly lower warfarin dose required (~35% reduction). Monitor INR closely."
+        },
+        "CC": {
+          "risk": "high",
+          "text": "CYP2C9 *3/*3. Near-absent CYP2C9 activity. Dramatically reduced warfarin requirement. Very high bleeding risk at standard doses. Genotype-guided dosing critical."
+        }
+      },
+      "references": ["PMID:15164072", "PMID:19228618", "PMID:28198005"]
+    },
+    {
+      "rsid": "rs9923231",
+      "gene": "VKORC1",
+      "chromosome": "16",
+      "position": 31107689,
+      "category": "pharmacogenomics",
+      "condition": "Warfarin sensitivity / Vitamin K cycle",
+      "risk_allele": "T",
+      "protective_allele": "C",
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "VKORC1 -1639G>A is the single most important genetic determinant of warfarin dose, explaining ~25% of dose variance. The A allele (T on positive strand) reduces VKORC1 expression, lowering vitamin K recycling and increasing warfarin sensitivity. Frequency is ~25-35% in South Asians.",
+      "interpretation": {
+        "CC": {
+          "risk": "typical",
+          "text": "VKORC1 GG genotype. Normal VKORC1 expression. Higher warfarin dose required (typically 5-7 mg/day)."
+        },
+        "CT": {
+          "risk": "moderate",
+          "text": "VKORC1 GA genotype. Intermediate VKORC1 expression. Moderate warfarin sensitivity. Typical dose 3-5 mg/day."
+        },
+        "TT": {
+          "risk": "elevated",
+          "text": "VKORC1 AA genotype. Low VKORC1 expression. High warfarin sensitivity. Typical dose 1.5-3 mg/day. Over-anticoagulation risk at standard doses."
+        }
+      },
+      "references": ["PMID:15930419", "PMID:19228618", "PMID:28198005"]
+    },
+    {
+      "rsid": "rs3745274",
+      "gene": "CYP2B6",
+      "chromosome": "19",
+      "position": 41512841,
+      "category": "pharmacogenomics",
+      "condition": "Efavirenz / Nevirapine / Bupropion metabolism",
+      "risk_allele": "T",
+      "protective_allele": "G",
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "CYP2B6 516G>T (Q172H) is the primary variant defining the CYP2B6*6 allele. Reduces efavirenz metabolism, leading to higher plasma levels and increased CNS side effects. The T allele frequency is ~25-35% in South Asians. WHO guidelines now recommend dolutegravir partly due to CYP2B6 variability.",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "CYP2B6 *1/*1 (extensive metabolizer). Normal efavirenz clearance. Standard dosing at 600 mg/day appropriate."
+        },
+        "GT": {
+          "risk": "moderate",
+          "text": "CYP2B6 *1/*6 (intermediate metabolizer). Elevated efavirenz plasma levels. Increased risk of CNS side effects. 400 mg dosing may be sufficient."
+        },
+        "TT": {
+          "risk": "elevated",
+          "text": "CYP2B6 *6/*6 (slow metabolizer). Markedly elevated efavirenz levels. High risk of neuropsychiatric adverse effects. Dose reduction to 200-400 mg or alternative antiretroviral recommended."
+        }
+      },
+      "references": ["PMID:15470382", "PMID:19238739", "PMID:26417955"]
+    },
+    {
+      "rsid": "rs1426654",
+      "gene": "SLC24A5",
+      "chromosome": "15",
+      "position": 48426484,
+      "category": "pigmentation",
+      "condition": "Skin pigmentation (ancestry-informative marker)",
+      "risk_allele": null,
+      "protective_allele": null,
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "SLC24A5 Ala111Thr is the most strongly selected variant in the human genome in Europeans, responsible for ~25-40% of skin color difference between Europeans and West Africans. South Asians show intermediate frequencies (~50-95% derived allele depending on latitude), reflecting the cline of selection for lighter skin in the subcontinent.",
+      "interpretation": {
+        "AA": {
+          "risk": "informative",
+          "text": "Ancestral genotype (Ala/Ala). Associated with darker pigmentation. Nearly fixed in West African and East Asian populations."
+        },
+        "AG": {
+          "risk": "informative",
+          "text": "Heterozygous. Intermediate pigmentation effect. Common in South Asians and admixed populations."
+        },
+        "GG": {
+          "risk": "informative",
+          "text": "Derived genotype (Thr/Thr). Associated with lighter pigmentation. Nearly fixed in Europeans. Common in South Asians, especially northern populations."
+        }
+      },
+      "references": ["PMID:16357253", "PMID:17182896", "PMID:23684745"]
+    },
+    {
+      "rsid": "rs16891982",
+      "gene": "SLC45A2",
+      "chromosome": "5",
+      "position": 33951693,
+      "category": "pigmentation",
+      "condition": "Skin pigmentation (ancestry-informative marker)",
+      "risk_allele": null,
+      "protective_allele": null,
+      "effect_size_or": null,
+      "significance": "moderate",
+      "description": "SLC45A2 (MATP) Leu374Phe is a major determinant of skin pigmentation in Europeans, under strong positive selection. The derived G allele (Leu) is at high frequency in Europeans but low in South Asians (~5-15%), making it a useful ancestry-informative marker distinguishing European from South Asian ancestry.",
+      "interpretation": {
+        "CC": {
+          "risk": "informative",
+          "text": "Ancestral genotype (Phe/Phe). Associated with darker pigmentation. Most common in non-European populations including South Asians."
+        },
+        "CG": {
+          "risk": "informative",
+          "text": "Heterozygous. Intermediate pigmentation effect. Suggests possible European admixture in South Asian background."
+        },
+        "GG": {
+          "risk": "informative",
+          "text": "Derived genotype (Leu/Leu). Associated with lighter skin. Nearly fixed in Europeans. Rare in South Asians without European admixture."
+        }
+      },
+      "references": ["PMID:17999355", "PMID:17182896", "PMID:23684745"]
+    },
+    {
+      "rsid": "rs12913832",
+      "gene": "HERC2",
+      "chromosome": "15",
+      "position": 28365618,
+      "category": "pigmentation",
+      "condition": "Eye color determination",
+      "risk_allele": null,
+      "protective_allele": null,
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "The single most important variant for eye color determination, located in an enhancer in HERC2 that regulates OCA2 expression in melanocytes. The A allele reduces OCA2 transcription, decreasing melanin in the iris. The derived A allele is rare in South Asians (<5%) but nearly fixed in blue-eyed Europeans.",
+      "interpretation": {
+        "GG": {
+          "risk": "informative",
+          "text": "Ancestral genotype. High OCA2 expression. Brown eyes predicted. This is the predominant genotype in South Asian populations."
+        },
+        "GA": {
+          "risk": "informative",
+          "text": "Heterozygous. Variable eye color possible (green, hazel). Partial reduction in iris melanin."
+        },
+        "AA": {
+          "risk": "informative",
+          "text": "Derived genotype. Strongly predicts blue eyes in Europeans. Substantially reduced OCA2 expression and iris melanin."
+        }
+      },
+      "references": ["PMID:18172690", "PMID:19778189", "PMID:20457092"]
+    },
+    {
+      "rsid": "rs4988235",
+      "gene": "MCM6",
+      "chromosome": "2",
+      "position": 136608646,
+      "category": "pigmentation",
+      "condition": "Lactase persistence / Lactose tolerance",
+      "risk_allele": null,
+      "protective_allele": null,
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "The C/T-13910 variant in MCM6 enhancer regulates LCT (lactase) gene expression. The T allele maintains lactase production into adulthood (lactase persistence), one of the strongest signals of recent positive selection in Europeans. South Asians have intermediate frequencies (~15-55% depending on pastoral history).",
+      "interpretation": {
+        "CC": {
+          "risk": "informative",
+          "text": "Lactase non-persistent. Lactase production declines after weaning. Likely lactose intolerant as adult. Common in most South Asian populations."
+        },
+        "CT": {
+          "risk": "informative",
+          "text": "Heterozygous. Lactase persistence is dominant, so lactase production maintained into adulthood. Can digest dairy without difficulty."
+        },
+        "TT": {
+          "risk": "informative",
+          "text": "Lactase persistent. Full lactase production maintained throughout life. Strong positive selection in pastoralist populations."
+        }
+      },
+      "references": ["PMID:11788828", "PMID:14614309", "PMID:15106124"]
+    },
+    {
+      "rsid": "rs1800407",
+      "gene": "OCA2",
+      "chromosome": "15",
+      "position": 28230318,
+      "category": "pigmentation",
+      "condition": "Eye color modification",
+      "risk_allele": null,
+      "protective_allele": null,
+      "effect_size_or": null,
+      "significance": "moderate",
+      "description": "OCA2 R419Q modifies eye color independent of the HERC2 rs12913832 variant. The A allele (Gln) is associated with lighter eye color (blue/green) and acts as a modifier in individuals heterozygous at the HERC2 locus. Rare in South Asians but informative for admixture detection.",
+      "interpretation": {
+        "GG": {
+          "risk": "informative",
+          "text": "Ancestral genotype (Arg/Arg). Standard OCA2 melanosomal pH regulation. Predominant in South Asian populations."
+        },
+        "GA": {
+          "risk": "informative",
+          "text": "Heterozygous (Arg/Gln). May modify eye color toward lighter shades, particularly in those heterozygous at HERC2."
+        },
+        "AA": {
+          "risk": "informative",
+          "text": "Derived genotype (Gln/Gln). Associated with green or blue eye color. Reduced OCA2 function. Very rare in South Asian populations."
+        }
+      },
+      "references": ["PMID:17236130", "PMID:18252222", "PMID:20457092"]
+    },
+    {
+      "rsid": "rs2228145",
+      "gene": "IL6R",
+      "chromosome": "1",
+      "position": 154426264,
+      "category": "immunity",
+      "condition": "Inflammation / Coronary artery disease / Rheumatoid arthritis",
+      "risk_allele": "C",
+      "protective_allele": "A",
+      "effect_size_or": 0.93,
+      "significance": "moderate",
+      "description": "IL6R Asp358Ala affects IL-6 receptor shedding. The A allele (Ala358) increases soluble IL-6R, paradoxically reducing membrane-bound IL-6 signaling and CRP levels. Despite elevated sIL-6R, the A allele protects against CAD and rheumatoid arthritis, validating IL-6 pathway as a therapeutic target.",
+      "interpretation": {
+        "CC": {
+          "risk": "moderate",
+          "text": "Asp/Asp genotype. Higher membrane-bound IL-6R signaling. Elevated CRP. Slightly higher CAD and rheumatoid arthritis risk."
+        },
+        "CA": {
+          "risk": "typical",
+          "text": "Asp/Ala genotype. Intermediate IL-6R shedding. Modest reduction in classical IL-6 signaling. ~7% reduced CAD risk."
+        },
+        "AA": {
+          "risk": "typical",
+          "text": "Ala/Ala genotype. Increased IL-6R shedding. Lower CRP despite higher sIL-6R. ~14% reduced CAD and RA risk. Tocilizumab targets this pathway."
+        }
+      },
+      "references": ["PMID:21378990", "PMID:22286173", "PMID:23104006"]
+    },
+    {
+      "rsid": "rs2476601",
+      "gene": "PTPN22",
+      "chromosome": "1",
+      "position": 114377568,
+      "category": "immunity",
+      "condition": "Autoimmune diseases (RA, T1D, SLE, thyroiditis)",
+      "risk_allele": "A",
+      "protective_allele": "G",
+      "effect_size_or": 1.75,
+      "significance": "high",
+      "description": "PTPN22 R620W is one of the strongest non-HLA autoimmune risk variants. The W allele (A) is a gain-of-function variant that alters T-cell receptor signaling thresholds, predisposing to multiple autoimmune conditions. Less common in South Asians (~1-3%) than Europeans (~8-10%).",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "No risk alleles. Normal PTPN22 phosphatase activity. Standard T-cell receptor signaling thresholds."
+        },
+        "GA": {
+          "risk": "elevated",
+          "text": "One risk allele. ~1.75x increased risk for rheumatoid arthritis, ~1.9x for type 1 diabetes. Altered T-cell activation threshold."
+        },
+        "AA": {
+          "risk": "high",
+          "text": "Two risk alleles (rare). Substantially elevated autoimmune risk. ~3x increased RA and T1D risk. Heightened immune surveillance recommended."
+        }
+      },
+      "references": ["PMID:15208781", "PMID:17554300", "PMID:22286173"]
+    },
+    {
+      "rsid": "rs3135388",
+      "gene": "HLA-DRB1",
+      "chromosome": "6",
+      "position": 32485028,
+      "category": "immunity",
+      "condition": "Multiple sclerosis risk",
+      "risk_allele": "A",
+      "protective_allele": "G",
+      "effect_size_or": 2.89,
+      "significance": "high",
+      "description": "This variant tags the HLA-DRB1*15:01 allele, the strongest genetic risk factor for multiple sclerosis. The HLA class II molecule presents myelin peptides to CD4+ T cells, driving autoimmune demyelination. The DRB1*15:01 haplotype frequency varies across South Asian sub-populations (~5-15%).",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "Does not carry the DRB1*15:01 tag. Average MS risk from this locus. Other HLA alleles may still influence risk."
+        },
+        "GA": {
+          "risk": "elevated",
+          "text": "Carries one copy of the DRB1*15:01 tag. ~2.9x increased MS risk. The strongest single genetic risk factor for multiple sclerosis."
+        },
+        "AA": {
+          "risk": "high",
+          "text": "Homozygous for DRB1*15:01 tag. ~6x increased MS risk. Very strong HLA-mediated susceptibility to multiple sclerosis."
+        }
+      },
+      "references": ["PMID:17660530", "PMID:21833088", "PMID:24076602"]
+    },
+    {
+      "rsid": "rs334",
+      "gene": "HBB",
+      "chromosome": "11",
+      "position": 5248232,
+      "category": "immunity",
+      "condition": "Sickle cell disease / Malaria resistance",
+      "risk_allele": "T",
+      "protective_allele": "A",
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "The sickle cell variant (HBB E6V) is the classic example of balancing selection: heterozygotes are protected against severe Plasmodium falciparum malaria (~10x reduced risk), while homozygotes develop sickle cell disease. Found at ~1-5% frequency in some South Asian tribal populations with historical malaria exposure.",
+      "interpretation": {
+        "AA": {
+          "risk": "typical",
+          "text": "Normal hemoglobin (HbA/HbA). No sickle cell trait. No enhanced malaria protection from this variant."
+        },
+        "AT": {
+          "risk": "carrier",
+          "text": "Sickle cell trait (HbA/HbS). Carrier, generally asymptomatic. ~10x protection against severe falciparum malaria. Rare complications under extreme hypoxia."
+        },
+        "TT": {
+          "risk": "high",
+          "text": "Sickle cell disease (HbS/HbS). Causes chronic hemolytic anemia, vaso-occlusive crises, and organ damage. Requires comprehensive hematologic management."
+        }
+      },
+      "references": ["PMID:11700273", "PMID:12482840", "PMID:20844036"]
+    },
+    {
+      "rsid": "rs1050828",
+      "gene": "G6PD",
+      "chromosome": "X",
+      "position": 153764217,
+      "category": "immunity",
+      "condition": "G6PD deficiency / Malaria resistance / Drug-induced hemolysis",
+      "risk_allele": "T",
+      "protective_allele": "C",
+      "effect_size_or": null,
+      "significance": "high",
+      "description": "G6PD Val68Met (G6PD A-) is an X-linked variant causing glucose-6-phosphate dehydrogenase deficiency. Affected individuals risk hemolytic anemia from oxidative stress triggers including fava beans, certain infections, and drugs (primaquine, dapsone, rasburicase). Provides partial malaria protection. Found at ~5-10% in some South Asian populations.",
+      "interpretation": {
+        "CC": {
+          "risk": "typical",
+          "text": "Normal G6PD activity. No drug-induced hemolysis risk from this variant. Standard drug prescribing applies."
+        },
+        "CT": {
+          "risk": "carrier",
+          "text": "Female heterozygote. Mosaic G6PD expression due to X-inactivation. Variable enzyme activity. Mild hemolysis possible with oxidative triggers."
+        },
+        "TT": {
+          "risk": "high",
+          "text": "G6PD deficient (hemizygous male or homozygous female). Avoid primaquine, dapsone, rasburicase, and high-dose vitamin C. Risk of hemolytic crisis with oxidative stress."
+        }
+      },
+      "references": ["PMID:19196961", "PMID:22107753", "PMID:23066080"]
+    },
+    {
+      "rsid": "rs5443",
+      "gene": "GNB3",
+      "chromosome": "12",
+      "position": 6954875,
+      "category": "south_asian",
+      "condition": "Hypertension / Obesity / Metabolic syndrome",
+      "risk_allele": "T",
+      "protective_allele": "C",
+      "effect_size_or": 1.35,
+      "significance": "moderate",
+      "description": "GNB3 C825T affects G-protein beta-3 subunit splicing, producing a truncated gain-of-function variant with enhanced intracellular signaling. The T allele is at markedly higher frequency in South Asians (~40-50%) compared to Europeans (~30%) and is associated with hypertension, obesity, and enhanced sodium retention.",
+      "interpretation": {
+        "CC": {
+          "risk": "typical",
+          "text": "Normal GNB3 signaling. Standard G-protein coupled receptor signal transduction. Average population risk for hypertension."
+        },
+        "CT": {
+          "risk": "moderate",
+          "text": "One T allele. Enhanced G-protein signaling. ~1.35x increased hypertension risk. Increased sodium sensitivity and adipogenesis."
+        },
+        "TT": {
+          "risk": "elevated",
+          "text": "Homozygous T allele. Significantly enhanced intracellular signaling. ~1.8x hypertension risk. Associated with obesity and metabolic syndrome, especially in South Asians."
+        }
+      },
+      "references": ["PMID:10072428", "PMID:17938337", "PMID:24861553"]
+    },
+    {
+      "rsid": "rs4994",
+      "gene": "ADRB3",
+      "chromosome": "8",
+      "position": 37823798,
+      "category": "south_asian",
+      "condition": "Obesity / Metabolic syndrome / Insulin resistance",
+      "risk_allele": "T",
+      "protective_allele": "C",
+      "effect_size_or": 1.25,
+      "significance": "moderate",
+      "description": "ADRB3 Trp64Arg affects beta-3 adrenergic receptor function in visceral adipose tissue and the gastrointestinal tract. The Arg variant (T allele) reduces lipolytic response to catecholamines, promoting visceral fat accumulation. Higher frequency in South Asian populations (~10-15%) and associated with the thrifty phenotype hypothesis.",
+      "interpretation": {
+        "CC": {
+          "risk": "typical",
+          "text": "Trp/Trp genotype. Normal beta-3 adrenergic receptor function. Standard lipolytic response to catecholamines in adipose tissue."
+        },
+        "CT": {
+          "risk": "moderate",
+          "text": "Trp/Arg genotype. Reduced lipolytic signaling. ~1.25x increased risk for visceral obesity and metabolic syndrome. May have lower resting metabolic rate."
+        },
+        "TT": {
+          "risk": "elevated",
+          "text": "Arg/Arg genotype. Significantly impaired beta-3 adrenergic signaling. Higher visceral fat tendency. Increased insulin resistance risk. Exercise particularly important for metabolic health."
+        }
+      },
+      "references": ["PMID:7647801", "PMID:16132051", "PMID:25626709"]
+    },
+    {
+      "rsid": "rs1044498",
+      "gene": "ENPP1",
+      "chromosome": "6",
+      "position": 131878735,
+      "category": "south_asian",
+      "condition": "Insulin resistance / Type 2 Diabetes / Obesity",
+      "risk_allele": "C",
+      "protective_allele": "A",
+      "effect_size_or": 1.38,
+      "significance": "moderate",
+      "description": "ENPP1 K121Q (rs1044498) encodes a variant in ectonucleotide pyrophosphatase/phosphodiesterase 1 that inhibits insulin receptor signaling. The Q allele (C) is at notably higher frequency in South Asians (~15-20%) and has been associated with insulin resistance, T2D, and childhood obesity in this population.",
+      "interpretation": {
+        "AA": {
+          "risk": "typical",
+          "text": "K/K genotype. Normal ENPP1 interaction with insulin receptor. Standard insulin signaling efficiency."
+        },
+        "AC": {
+          "risk": "moderate",
+          "text": "K/Q genotype. ENPP1 Q variant partially inhibits insulin receptor autophosphorylation. ~1.38x increased risk for insulin resistance and T2D."
+        },
+        "CC": {
+          "risk": "elevated",
+          "text": "Q/Q genotype. Maximal ENPP1 inhibition of insulin receptor. ~1.9x increased T2D risk. Strongly associated with early-onset insulin resistance in South Asians."
+        }
+      },
+      "references": ["PMID:15677715", "PMID:16964256", "PMID:19056611"]
+    },
+    {
+      "rsid": "rs17300539",
+      "gene": "ADIPOQ",
+      "chromosome": "3",
+      "position": 186560462,
+      "category": "south_asian",
+      "condition": "Hypoadiponectinemia / Metabolic syndrome / Type 2 Diabetes",
+      "risk_allele": "A",
+      "protective_allele": "G",
+      "effect_size_or": 1.30,
+      "significance": "moderate",
+      "description": "ADIPOQ -11391G>A is a promoter variant affecting adiponectin expression. Adiponectin is a key insulin-sensitizing adipokine, and low levels (hypoadiponectinemia) are characteristic of South Asian metabolic syndrome. The A allele reduces adiponectin transcription, exacerbating the metabolic risk profile common in this population.",
+      "interpretation": {
+        "GG": {
+          "risk": "typical",
+          "text": "Normal ADIPOQ promoter activity. Standard adiponectin expression. Typical metabolic protection from adiponectin signaling."
+        },
+        "GA": {
+          "risk": "moderate",
+          "text": "One risk allele. ~15-20% reduced adiponectin levels. ~1.30x increased risk for metabolic syndrome and T2D. Insulin sensitivity mildly impaired."
+        },
+        "AA": {
+          "risk": "elevated",
+          "text": "Two risk alleles. Substantially reduced adiponectin levels. ~1.7x increased metabolic syndrome risk. Pronounced insulin resistance. Weight management and exercise especially beneficial."
+        }
+      },
+      "references": ["PMID:16369549", "PMID:18437232", "PMID:22344313"]
+    }
+  ]
+}

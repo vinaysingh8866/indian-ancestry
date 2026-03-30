@@ -1,0 +1,24 @@
+# Large local data directories (20GB + 30GB)
+data/
+results/
+
+# Rust source (not used on Vercel)
+crates/
+target/
+
+# Docker (not used on Vercel)
+docker/
+
+# Scripts
+scripts/
+
+# Node modules (Vercel installs during build)
+frontend/node_modules/
+
+# Large reference data (consumer upload feature disabled for now)
+api/consumer/_ref/
+python/sidecar/data/reference_cache.npz
+python/sidecar/data/reference_cache_rsid_idx.pkl
+
+# Git
+.git/
